@@ -1,0 +1,20 @@
+# Dashboard theme matched to the venue logo (docs/logo.png): dark navy with gold accents.
+[theme]
+base = "dark"
+primaryColor = "#D9A441"              # gold / amber accent
+backgroundColor = "#0B1526"           # navy
+secondaryBackgroundColor = "#13213A"  # panels
+textColor = "#E8E3D6"                 # warm off-white
+font = "Rubik"                        # bundled locally (static/fonts), works offline
+
+[[theme.fontFaces]]
+family = "Rubik"
+url = "app/static/fonts/Rubik-VariableFont_wght.ttf"
+weight = "300 900"
+
+[server]
+headless = true
+enableStaticServing = true            # serves ./static at /app/static (the Rubik font)
+
+[browser]
+gatherUsageStats = false
