@@ -1,0 +1,2193 @@
+TRACE  policy=base  week=7  day=5 (Thu)  seed=20261
+
+booking Thu slot 1: g1 n=6 k=0.9 L=beginners F=low W=3 P=medium -> Mansion (book Thu 10:00.00)
+booking Thu slot 2: g2 n=5 k=0.95 L=experienced F=low W=3 P=medium -> Mansion (book Thu 11:15.00)
+booking Thu slot 2: g3 n=5 k=0.95 L=experienced F=medium W=2 P=hard -> Lab (book Thu 11:15.00)
+booking Thu slot 3: g4 n=3 k=1.1 L=beginners F=high W=1 P=easy -> Bank (book Thu 12:30.00)
+booking Thu slot 3: g5 n=4 k=1.0 L=experienced F=medium W=2 P=medium -> Croc (book Thu 12:30.00)
+booking Thu slot 3: n=3 L=beginners P=easy -> REJECTED
+booking Thu slot 4: g6 n=6 k=0.9 L=experienced F=high W=1 P=hard -> Lab (book Thu 13:45.00)
+booking Thu slot 4: g7 n=2 k=1.2 L=experienced F=high W=1 P=medium -> Croc (book Thu 13:45.00)
+booking Thu slot 4: n=8 L=experienced P=medium -> REJECTED
+booking Thu slot 4: g8 n=4 k=1.0 L=beginners F=high W=1 P=hard -> Gauss (book Thu 13:45.00)
+booking Thu slot 4: n=6 L=experienced P=hard -> REJECTED
+booking Thu slot 5: g9 n=2 k=1.2 L=beginners F=low W=3 P=medium -> Croc (book Thu 15:00.00)
+booking Thu slot 5: g10 n=2 k=1.2 L=beginners F=medium W=2 P=easy -> Bank (book Thu 15:00.00)
+booking Thu slot 5: g11 n=4 k=1.0 L=experienced F=medium W=2 P=medium -> Mansion (book Thu 15:00.00)
+booking Thu slot 5: n=4 L=experienced P=medium -> REJECTED
+booking Thu slot 5: n=7 L=experienced P=medium -> REJECTED
+booking Thu slot 5: n=6 L=experienced P=easy -> REJECTED
+booking Thu slot 6: g12 n=4 k=1.0 L=beginners F=high W=1 P=hard -> Gauss (book Thu 16:15.00)
+booking Thu slot 6: g13 n=4 k=1.0 L=experts F=high W=1 P=hard -> Lab (book Thu 16:15.00)
+booking Thu slot 6: n=6 L=experienced P=hard -> REJECTED
+booking Thu slot 6: g14 n=3 k=1.1 L=beginners F=high W=1 P=easy -> Bank (book Thu 16:15.00)
+booking Thu slot 6: n=6 L=beginners P=easy -> REJECTED
+booking Thu slot 6: n=5 L=beginners P=easy -> REJECTED
+booking Thu slot 6: g15 n=6 k=0.9 L=experts F=medium W=2 P=medium -> Croc (book Thu 16:15.00)
+booking Thu slot 6: g16 n=4 k=1.0 L=experienced F=high W=1 P=medium -> Mansion (book Thu 16:15.00)
+booking Thu slot 7: g17 n=5 k=0.95 L=beginners F=medium W=2 P=easy -> Bank (book Thu 17:30.00)
+booking Thu slot 7: g18 n=4 k=1.0 L=experienced F=medium W=2 P=medium -> Croc (book Thu 17:30.00)
+booking Thu slot 8: g19 n=4 k=1.0 L=beginners F=medium W=2 P=medium -> Mansion (book Thu 18:45.00)
+booking Thu slot 8: g20 n=4 k=1.0 L=beginners F=low W=3 P=easy -> Bank (book Thu 18:45.00)
+booking Thu slot 8: g21 n=4 k=1.0 L=experienced F=medium W=2 P=hard -> Lab (book Thu 18:45.00)
+booking Thu slot 8: n=5 L=beginners P=easy -> REJECTED
+booking Thu slot 9: g22 n=3 k=1.1 L=beginners F=low W=3 P=hard -> Lab (book Thu 20:00.00)
+booking Thu slot 9: n=6 L=beginners P=easy -> REJECTED
+booking Thu slot 9: g23 n=5 k=0.95 L=beginners F=low W=3 P=easy -> Bank (book Thu 20:00.00)
+booking Thu slot 10: g24 n=4 k=1.0 L=experts F=low W=3 P=hard -> Lab (book Thu 21:15.00)
+booking Thu slot 10: g25 n=4 k=1.0 L=beginners F=low W=3 P=medium -> Croc (book Thu 21:15.00)
+booking Thu slot 10: g26 n=4 k=1.0 L=beginners F=medium W=2 P=easy -> Bank (book Thu 21:15.00)
+booking Thu slot 10: n=8 L=beginners P=easy -> REJECTED
+booking Thu slot 10: g27 n=6 k=0.9 L=experienced F=medium W=2 P=hard -> Gauss (book Thu 21:15.00)
+booking Thu slot 10: n=2 L=beginners P=easy -> REJECTED
+Thu 09:42.61  [1 group arrival] g1
+    g1 arrives for Mansion (booked Thu 10:00.00), joins Q_B
+        OPS (no operators)
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:ready Gauss:ready | Q_B=[g1] Q_P=[-]
+Thu 10:00.00  [9 shift start] 
+    morning shift starts: op1, op2
+    allocation: briefing g1
+        argmin N=0 among {op1, op2} -> op2
+        start briefing g1 by op2 (N=1, W=3)
+        OPS op1(m)[free|L=-] op2(m)[brief:g1|L=g1]
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:06.12  [2 briefing end] g1
+    op2 finished briefing g1
+        GAME START g1 in Mansion (delay 6.12 min)
+        g1 stage 1: solve time 23.55 -> Thu 10:29.66
+        OPS op1(m)[free|L=-] op2(m)[free|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:13.01  [4 hint request] g1
+    g1 asks for a hint (stage 1); responsible op2 is free
+        start hint op2 -> g1 (waited 0.00, remaining solve 16.66)
+        OPS op1(m)[free|L=-] op2(m)[hint:g1|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:14.82  [6 hint-giving end] g1
+    op2 finished the hint to g1
+        g1 remaining solve time halved: 16.66 -> 8.33, stage end Thu 10:23.15
+        OPS op1(m)[free|L=-] op2(m)[free|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:22.83  [4 hint request] g1
+    g1 asks for a hint (stage 1); responsible op2 is free
+        start hint op2 -> g1 (waited 0.00, remaining solve 0.32)
+        OPS op1(m)[free|L=-] op2(m)[hint:g1|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:24.35  [6 hint-giving end] g1
+    op2 finished the hint to g1
+        g1 remaining solve time halved: 0.32 -> 0.16, stage end Thu 10:24.50
+        OPS op1(m)[free|L=-] op2(m)[free|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:24.50  [3 stage end] g1
+    g1 completed stage 1
+        g1 stage 2: solve time 26.86 -> Thu 10:51.37
+        OPS op1(m)[free|L=-] op2(m)[free|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:32.59  [4 hint request] g1
+    g1 asks for a hint (stage 2); responsible op2 is free
+        start hint op2 -> g1 (waited 0.00, remaining solve 18.78)
+        OPS op1(m)[free|L=-] op2(m)[hint:g1|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:34.61  [6 hint-giving end] g1
+    op2 finished the hint to g1
+        g1 remaining solve time halved: 18.78 -> 9.39, stage end Thu 10:44.00
+        OPS op1(m)[free|L=-] op2(m)[free|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:40.58  [4 hint request] g1
+    g1 asks for a hint (stage 2); responsible op2 is free
+        start hint op2 -> g1 (waited 0.00, remaining solve 3.42)
+        OPS op1(m)[free|L=-] op2(m)[hint:g1|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:42.04  [6 hint-giving end] g1
+    op2 finished the hint to g1
+        g1 remaining solve time halved: 3.42 -> 1.71, stage end Thu 10:43.75
+        OPS op1(m)[free|L=-] op2(m)[free|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:43.75  [3 stage end] g1
+    g1 completed stage 2
+        g1 stage 3: solve time 20.99 -> Thu 11:04.74
+        OPS op1(m)[free|L=-] op2(m)[free|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:49.80  [4 hint request] g1
+    g1 asks for a hint (stage 3); responsible op2 is free
+        start hint op2 -> g1 (waited 0.00, remaining solve 14.94)
+        OPS op1(m)[free|L=-] op2(m)[hint:g1|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:51.55  [6 hint-giving end] g1
+    op2 finished the hint to g1
+        g1 remaining solve time halved: 14.94 -> 7.47, stage end Thu 10:59.01
+        OPS op1(m)[free|L=-] op2(m)[free|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:55.87  [1 group arrival] g2
+    g2 arrives for Mansion (booked Thu 11:15.00), joins Q_B
+    allocation: briefing g2
+        argmin N=0 among {op1} -> op1
+        start briefing g2 by op1 (N=1, W=3)
+        OPS op1(m)[brief:g2|L=g2] op2(m)[free|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 10:58.70  [4 hint request] g1
+    g1 asks for a hint (stage 3); responsible op2 is free
+        start hint op2 -> g1 (waited 0.00, remaining solve 0.31)
+        OPS op1(m)[brief:g2|L=g2] op2(m)[hint:g1|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:00.06  [6 hint-giving end] g1
+    op2 finished the hint to g1
+        g1 remaining solve time halved: 0.31 -> 0.16, stage end Thu 11:00.22
+        OPS op1(m)[brief:g2|L=g2] op2(m)[free|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:00.22  [3 stage end] g1
+    g1 completed stage 3
+        OPS op1(m)[brief:g2|L=g2] op2(m)[free|L=g1]
+        ROOMS Bank:ready Mansion:game(g1) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:00.22  [7 game end] g1
+    GAME END g1 in Mansion: SUCCESS (played 54.10 min)
+    allocation: room prep Mansion
+        random among {op2} -> op2
+        op2 starts prep of Mansion (16.76 min)
+        OPS op1(m)[brief:g2|L=g2] op2(m)[prep:Mansion|L=-]
+        ROOMS Bank:ready Mansion:prep(Tr=16.76) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:02.00  [2 briefing end] g2
+    op1 finished briefing g2
+        g2 cannot start yet (room Mansion prep)
+        OPS op1(m)[free|L=g2] op2(m)[prep:Mansion|L=-]
+        ROOMS Bank:ready Mansion:prep(Tr=16.76) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:16.97  [8 room-prep end] Mansion
+    op2 finished prep of Mansion
+        GAME START g2 in Mansion (delay 1.97 min)
+        g2 stage 1: solve time 21.17 -> Thu 11:38.14
+        OPS op1(m)[free|L=g2] op2(m)[free|L=-]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:17.15  [1 group arrival] g3
+    g3 arrives for Lab (booked Thu 11:15.00), joins Q_B
+    allocation: briefing g3
+        argmin N=0 among {op2} -> op2
+        start briefing g3 by op2 (N=1, W=2)
+        OPS op1(m)[free|L=g2] op2(m)[brief:g3|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:21.64  [2 briefing end] g3
+    op2 finished briefing g3
+        GAME START g3 in Lab (delay 6.64 min)
+        g3 stage 1: solve time 26.41 -> Thu 11:48.05
+        OPS op1(m)[free|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:22.07  [4 hint request] g2
+    g2 asks for a hint (stage 1); responsible op1 is free
+        start hint op1 -> g2 (waited 0.00, remaining solve 16.07)
+        OPS op1(m)[hint:g2|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:24.59  [6 hint-giving end] g2
+    op1 finished the hint to g2
+        g2 remaining solve time halved: 16.07 -> 8.04, stage end Thu 11:32.63
+        OPS op1(m)[free|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:31.64  [5 hint offer] g3
+    g3 refuses the hint offer (u=0.739 > p=0.5)
+        OPS op1(m)[free|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:31.75  [4 hint request] g2
+    g2 asks for a hint (stage 1); responsible op1 is free
+        start hint op1 -> g2 (waited 0.00, remaining solve 0.88)
+        OPS op1(m)[hint:g2|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:32.41  [4 hint request] g3
+    g3 asks for a hint (stage 1); responsible op2 is free
+        start hint op2 -> g3 (waited 0.00, remaining solve 15.64)
+        OPS op1(m)[hint:g2|L=g2] op2(m)[hint:g3|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:33.04  [6 hint-giving end] g2
+    op1 finished the hint to g2
+        g2 remaining solve time halved: 0.88 -> 0.44, stage end Thu 11:33.48
+        OPS op1(m)[free|L=g2] op2(m)[hint:g3|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:33.48  [3 stage end] g2
+    g2 completed stage 1
+        g2 stage 2: solve time 26.59 -> Thu 12:00.07
+        OPS op1(m)[free|L=g2] op2(m)[hint:g3|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:35.20  [6 hint-giving end] g3
+    op2 finished the hint to g3
+        g3 remaining solve time halved: 15.64 -> 7.82, stage end Thu 11:43.02
+        OPS op1(m)[free|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:39.62  [4 hint request] g2
+    g2 asks for a hint (stage 2); responsible op1 is free
+        start hint op1 -> g2 (waited 0.00, remaining solve 20.45)
+        OPS op1(m)[hint:g2|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:41.02  [6 hint-giving end] g2
+    op1 finished the hint to g2
+        g2 remaining solve time halved: 20.45 -> 10.23, stage end Thu 11:51.25
+        OPS op1(m)[free|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:43.02  [3 stage end] g3
+    g3 completed stage 1
+        g3 stage 2: solve time 29.63 -> Thu 12:12.65
+        OPS op1(m)[free|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:48.92  [4 hint request] g2
+    g2 asks for a hint (stage 2); responsible op1 is free
+        start hint op1 -> g2 (waited 0.00, remaining solve 2.33)
+        OPS op1(m)[hint:g2|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:50.83  [6 hint-giving end] g2
+    op1 finished the hint to g2
+        g2 remaining solve time halved: 2.33 -> 1.16, stage end Thu 11:51.99
+        OPS op1(m)[free|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:51.99  [3 stage end] g2
+    g2 completed stage 2
+        g2 stage 3: solve time 23.34 -> Thu 12:15.33
+        OPS op1(m)[free|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:55.45  [4 hint request] g3
+    g3 asks for a hint (stage 2); responsible op2 is free
+        start hint op2 -> g3 (waited 0.00, remaining solve 17.20)
+        OPS op1(m)[free|L=g2] op2(m)[hint:g3|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:58.35  [4 hint request] g2
+    g2 asks for a hint (stage 3); responsible op1 is free
+        start hint op1 -> g2 (waited 0.00, remaining solve 16.97)
+        OPS op1(m)[hint:g2|L=g2] op2(m)[hint:g3|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:59.07  [6 hint-giving end] g3
+    op2 finished the hint to g3
+        g3 remaining solve time halved: 17.20 -> 8.60, stage end Thu 12:07.67
+        OPS op1(m)[hint:g2|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 11:59.48  [6 hint-giving end] g2
+    op1 finished the hint to g2
+        g2 remaining solve time halved: 16.97 -> 8.49, stage end Thu 12:07.96
+        OPS op1(m)[free|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:04.80  [4 hint request] g2
+    g2 asks for a hint (stage 3); responsible op1 is free
+        start hint op1 -> g2 (waited 0.00, remaining solve 3.16)
+        OPS op1(m)[hint:g2|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:06.65  [6 hint-giving end] g2
+    op1 finished the hint to g2
+        g2 remaining solve time halved: 3.16 -> 1.58, stage end Thu 12:08.23
+        OPS op1(m)[free|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:07.67  [3 stage end] g3
+    g3 completed stage 2
+        g3 stage 3: solve time 32.93 -> Thu 12:40.60
+        OPS op1(m)[free|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:08.23  [3 stage end] g2
+    g2 completed stage 3
+        OPS op1(m)[free|L=g2] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:game(g2) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:08.23  [7 game end] g2
+    GAME END g2 in Mansion: SUCCESS (played 51.26 min)
+    allocation: room prep Mansion
+        random among {op1, op2} -> op2
+        op2 starts prep of Mansion (10.69 min)
+        OPS op1(m)[free|L=-] op2(m)[prep:Mansion|L=g3]
+        ROOMS Bank:ready Mansion:prep(Tr=10.69) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:15.67  [1 group arrival] g4
+    g4 arrives for Bank (booked Thu 12:30.00), joins Q_B
+    allocation: briefing g4
+        argmin N=0 among {op1} -> op1
+        start briefing g4 by op1 (N=1, W=1)
+        OPS op1(m)[brief:g4|L=g4] op2(m)[prep:Mansion|L=g3]
+        ROOMS Bank:ready Mansion:prep(Tr=10.69) Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:18.92  [8 room-prep end] Mansion
+    op2 finished prep of Mansion
+        OPS op1(m)[brief:g4|L=g4] op2(m)[free|L=g3]
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:19.67  [5 hint offer] g3
+    g3 accepts the hint offer (u=0.491 <= p=0.5)
+    g3 asks for a hint (stage 3); responsible op2 is free
+        start hint op2 -> g3 (waited 0.00, remaining solve 20.93)
+        OPS op1(m)[brief:g4|L=g4] op2(m)[hint:g3|L=g3]
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:20.13  [2 briefing end] g4
+    op1 finished briefing g4
+        GAME START g4 in Bank (delay 0.00 min)
+        g4 stage 1: solve time 24.95 -> Thu 12:45.08
+        OPS op1(m)[free|L=g4] op2(m)[hint:g3|L=g3]
+        ROOMS Bank:game(g4) Mansion:ready Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:21.64  [7 game end] g3
+    60 minutes over for g3 during a hint: game ends at hint end Thu 12:21.72
+        OPS op1(m)[free|L=g4] op2(m)[hint:g3|L=g3]
+        ROOMS Bank:game(g4) Mansion:ready Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:21.72  [6 hint-giving end] g3
+    op2 finished the hint to g3
+        g3 remaining solve time halved: 20.93 -> 10.47, stage end Thu 12:32.19
+        OPS op1(m)[free|L=g4] op2(m)[free|L=g3]
+        ROOMS Bank:game(g4) Mansion:ready Croc:ready Lab:game(g3) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:21.72  [7 game end] g3
+    GAME END g3 in Lab: no success (played 60.08 min)
+    allocation: room prep Lab
+        random among {op1, op2} -> op2
+        op2 starts prep of Lab (14.98 min)
+        OPS op1(m)[free|L=g4] op2(m)[prep:Lab|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:ready Lab:prep(Tr=14.98) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:30.13  [5 hint offer] g4
+    g4 refuses the hint offer (u=0.563 > p=0.3)
+        OPS op1(m)[free|L=g4] op2(m)[prep:Lab|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:ready Lab:prep(Tr=14.98) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:32.51  [1 group arrival] g5
+    g5 arrives for Croc (booked Thu 12:30.00), joins Q_B
+    allocation: briefing g5
+        argmin N=1 among {op1} -> op1
+        start briefing g5 by op1 (N=2, W=3)
+        OPS op1(m)[brief:g5|L=g4,g5] op2(m)[prep:Lab|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:ready Lab:prep(Tr=14.98) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:35.13  [5 hint offer] g4
+    g4 refuses the hint offer (u=0.935 > p=0.3)
+        OPS op1(m)[brief:g5|L=g4,g5] op2(m)[prep:Lab|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:ready Lab:prep(Tr=14.98) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:36.69  [8 room-prep end] Lab
+    op2 finished prep of Lab
+        OPS op1(m)[brief:g5|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:36.71  [2 briefing end] g5
+    op1 finished briefing g5
+        GAME START g5 in Croc (delay 6.71 min)
+        g5 stage 1: solve time 20.82 -> Thu 12:57.53
+        OPS op1(m)[free|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:38.95  [4 hint request] g4
+    g4 asks for a hint (stage 1); responsible op1 is free
+        start hint op1 -> g4 (waited 0.00, remaining solve 6.13)
+        OPS op1(m)[hint:g4|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:42.65  [6 hint-giving end] g4
+    op1 finished the hint to g4
+        g4 remaining solve time halved: 6.13 -> 3.07, stage end Thu 12:45.72
+        OPS op1(m)[free|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:45.72  [3 stage end] g4
+    g4 completed stage 1
+        g4 stage 2: solve time 30.76 -> Thu 13:16.48
+        OPS op1(m)[free|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:46.71  [5 hint offer] g5
+    g5 accepts the hint offer (u=0.390 <= p=0.5)
+    g5 asks for a hint (stage 1); responsible op1 is free
+        start hint op1 -> g5 (waited 0.00, remaining solve 10.82)
+        OPS op1(m)[hint:g5|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:48.89  [6 hint-giving end] g5
+    op1 finished the hint to g5
+        g5 remaining solve time halved: 10.82 -> 5.41, stage end Thu 12:54.30
+        OPS op1(m)[free|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 12:54.30  [3 stage end] g5
+    g5 completed stage 1
+        g5 stage 2: solve time 26.95 -> Thu 13:21.24
+        OPS op1(m)[free|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 13:00.72  [5 hint offer] g4
+    g4 accepts the hint offer (u=0.222 <= p=0.3)
+    g4 asks for a hint (stage 2); responsible op1 is free
+        start hint op1 -> g4 (waited 0.00, remaining solve 15.76)
+        OPS op1(m)[hint:g4|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 13:02.59  [6 hint-giving end] g4
+    op1 finished the hint to g4
+        g4 remaining solve time halved: 15.76 -> 7.88, stage end Thu 13:10.47
+        OPS op1(m)[free|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 13:08.02  [4 hint request] g5
+    g5 asks for a hint (stage 2); responsible op1 is free
+        start hint op1 -> g5 (waited 0.00, remaining solve 13.22)
+        OPS op1(m)[hint:g5|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 13:10.35  [6 hint-giving end] g5
+    op1 finished the hint to g5
+        g5 remaining solve time halved: 13.22 -> 6.61, stage end Thu 13:16.96
+        OPS op1(m)[free|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 13:10.47  [3 stage end] g4
+    g4 completed stage 2
+        g4 stage 3: solve time 28.86 -> Thu 13:39.33
+        OPS op1(m)[free|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 13:16.96  [3 stage end] g5
+    g5 completed stage 2
+        g5 stage 3: solve time 27.00 -> Thu 13:43.96
+        OPS op1(m)[free|L=g4,g5] op2(m)[free|L=-]
+        ROOMS Bank:game(g4) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 13:20.13  [7 game end] g4
+    GAME END g4 in Bank: no success (played 60.00 min)
+    allocation: room prep Bank
+        random among {op1, op2} -> op2
+        op2 starts prep of Bank (18.62 min)
+        OPS op1(m)[free|L=g5] op2(m)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=18.62) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 13:27.36  [4 hint request] g5
+    g5 asks for a hint (stage 3); responsible op1 is free
+        start hint op1 -> g5 (waited 0.00, remaining solve 16.60)
+        OPS op1(m)[hint:g5|L=g5] op2(m)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=18.62) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 13:28.34  [6 hint-giving end] g5
+    op1 finished the hint to g5
+        g5 remaining solve time halved: 16.60 -> 8.30, stage end Thu 13:36.65
+        OPS op1(m)[free|L=g5] op2(m)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=18.62) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 13:35.26  [1 group arrival] g8
+    g8 arrives for Gauss (booked Thu 13:45.00), joins Q_B
+    allocation: briefing g8
+        argmin N=1 among {op1} -> op1
+        start briefing g8 by op1 (N=2, W=3)
+        OPS op1(m)[brief:g8|L=g5,g8] op2(m)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=18.62) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 13:36.65  [3 stage end] g5
+    g5 completed stage 3
+        OPS op1(m)[brief:g8|L=g5,g8] op2(m)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=18.62) Mansion:ready Croc:game(g5) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 13:36.65  [7 game end] g5
+    GAME END g5 in Croc: SUCCESS (played 59.93 min)
+        OPS op1(m)[brief:g8|L=g8] op2(m)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=18.62) Mansion:ready Croc:wait Lab:ready Gauss:ready | Q_B=[-] Q_P=[Croc]
+Thu 13:38.75  [8 room-prep end] Bank
+    op2 finished prep of Bank
+    allocation: room prep Croc
+        random among {op2} -> op2
+        op2 starts prep of Croc (14.36 min)
+        OPS op1(m)[brief:g8|L=g8] op2(m)[prep:Croc|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:prep(Tr=14.36) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 13:39.74  [2 briefing end] g8
+    op1 finished briefing g8
+        GAME START g8 in Gauss (delay 0.00 min)
+        g8 stage 1: solve time 31.13 -> Thu 14:10.88
+        OPS op1(m)[free|L=g8] op2(m)[prep:Croc|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:prep(Tr=14.36) Lab:ready Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 13:40.29  [1 group arrival] g6
+    g6 arrives for Lab (booked Thu 13:45.00), joins Q_B
+    allocation: briefing g6
+        argmin N=1 among {op1} -> op1
+        start briefing g6 by op1 (N=2, W=2)
+        OPS op1(m)[brief:g6|L=g8,g6] op2(m)[prep:Croc|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:prep(Tr=14.36) Lab:ready Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 13:45.54  [2 briefing end] g6
+    op1 finished briefing g6
+        GAME START g6 in Lab (delay 0.54 min)
+        g6 stage 1: solve time 26.27 -> Thu 14:11.80
+        OPS op1(m)[free|L=g8,g6] op2(m)[prep:Croc|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:prep(Tr=14.36) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 13:49.74  [5 hint offer] g8
+    g8 refuses the hint offer (u=0.710 > p=0.3)
+        OPS op1(m)[free|L=g8,g6] op2(m)[prep:Croc|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:prep(Tr=14.36) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 13:53.11  [8 room-prep end] Croc
+    op2 finished prep of Croc
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 13:54.74  [5 hint offer] g8
+    g8 refuses the hint offer (u=0.599 > p=0.3)
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 13:55.54  [5 hint offer] g6
+    g6 refuses the hint offer (u=0.864 > p=0.3)
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 13:59.05  [1 group arrival] g7
+    g7 arrives for Croc (booked Thu 13:45.00), joins Q_B
+    allocation: briefing g7
+        argmin N=0 among {op2} -> op2
+        start briefing g7 by op2 (N=1, W=1)
+        OPS op1(m)[free|L=g8,g6] op2(m)[brief:g7|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 13:59.74  [5 hint offer] g8
+    g8 accepts the hint offer (u=0.167 <= p=0.3)
+    g8 asks for a hint (stage 1); responsible op1 is free
+        start hint op1 -> g8 (waited 0.00, remaining solve 11.13)
+        OPS op1(m)[hint:g8|L=g8,g6] op2(m)[brief:g7|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:00.54  [5 hint offer] g6
+    g6 refuses the hint offer (u=0.801 > p=0.3)
+        OPS op1(m)[hint:g8|L=g8,g6] op2(m)[brief:g7|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:01.90  [6 hint-giving end] g8
+    op1 finished the hint to g8
+        g8 remaining solve time halved: 11.13 -> 5.57, stage end Thu 14:07.46
+        OPS op1(m)[free|L=g8,g6] op2(m)[brief:g7|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:02.64  [4 hint request] g6
+    g6 asks for a hint (stage 1); responsible op1 is free
+        start hint op1 -> g6 (waited 0.00, remaining solve 9.17)
+        OPS op1(m)[hint:g6|L=g8,g6] op2(m)[brief:g7|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:03.42  [2 briefing end] g7
+    op2 finished briefing g7
+        GAME START g7 in Croc (delay 18.42 min)
+        g7 stage 1: solve time 21.68 -> Thu 14:25.10
+        OPS op1(m)[hint:g6|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:04.71  [6 hint-giving end] g6
+    op1 finished the hint to g6
+        g6 remaining solve time halved: 9.17 -> 4.58, stage end Thu 14:09.29
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:07.46  [3 stage end] g8
+    g8 completed stage 1
+        g8 stage 2: solve time 50.48 -> Thu 14:57.94
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:09.29  [3 stage end] g6
+    g6 completed stage 1
+        g6 stage 2: solve time 36.08 -> Thu 14:45.37
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:13.42  [5 hint offer] g7
+    g7 refuses the hint offer (u=0.934 > p=0.3)
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:18.42  [5 hint offer] g7
+    g7 refuses the hint offer (u=0.591 > p=0.3)
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:22.46  [5 hint offer] g8
+    g8 refuses the hint offer (u=0.752 > p=0.3)
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:23.38  [4 hint request] g7
+    g7 asks for a hint (stage 1); responsible op2 is free
+        start hint op2 -> g7 (waited 0.00, remaining solve 1.72)
+        OPS op1(m)[free|L=g8,g6] op2(m)[hint:g7|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:24.22  [6 hint-giving end] g7
+    op2 finished the hint to g7
+        g7 remaining solve time halved: 1.72 -> 0.86, stage end Thu 14:25.08
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:24.29  [5 hint offer] g6
+    g6 refuses the hint offer (u=0.784 > p=0.3)
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:25.08  [3 stage end] g7
+    g7 completed stage 1
+        g7 stage 2: solve time 38.97 -> Thu 15:04.04
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:26.08  [4 hint request] g6
+    g6 asks for a hint (stage 2); responsible op1 is free
+        start hint op1 -> g6 (waited 0.00, remaining solve 19.30)
+        OPS op1(m)[hint:g6|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:27.46  [5 hint offer] g8
+    g8 refuses the hint offer (u=0.775 > p=0.3)
+        OPS op1(m)[hint:g6|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:28.05  [4 hint request] g8
+    g8 asks for a hint (stage 2); responsible op1 is hint
+        g8 waits in Q_H[op1]
+        OPS op1(m)[hint:g6|L=g8,g6|QH=g8] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:28.62  [6 hint-giving end] g6
+    op1 finished the hint to g6
+        g6 remaining solve time halved: 19.30 -> 9.65, stage end Thu 14:38.27
+    allocation: op1 serves own hint queue -> g8
+        start hint op1 -> g8 (waited 0.57, remaining solve 29.31)
+        OPS op1(m)[hint:g8|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:29.97  [6 hint-giving end] g8
+    op1 finished the hint to g8
+        g8 remaining solve time halved: 29.31 -> 14.66, stage end Thu 14:44.63
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:38.27  [3 stage end] g6
+    g6 completed stage 2
+        g6 stage 3: solve time 26.11 -> Thu 15:04.38
+        OPS op1(m)[free|L=g8,g6] op2(m)[free|L=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:39.07  [1 group arrival] g11
+    g11 arrives for Mansion (booked Thu 15:00.00), joins Q_B
+    allocation: briefing g11
+        argmin N=1 among {op2} -> op2
+        start briefing g11 by op2 (N=2, W=3)
+        OPS op1(m)[free|L=g8,g6] op2(m)[brief:g11|L=g7,g11]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:game(g8) | Q_B=[-] Q_P=[-]
+Thu 14:39.74  [7 game end] g8
+    GAME END g8 in Gauss: no success (played 60.00 min)
+    allocation: room prep Gauss
+        random among {op1} -> op1
+        op1 starts prep of Gauss (15.36 min)
+        OPS op1(m)[prep:Gauss|L=g6] op2(m)[brief:g11|L=g7,g11]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:prep(Tr=15.36) | Q_B=[-] Q_P=[-]
+Thu 14:40.08  [5 hint offer] g7
+    g7 refuses the hint offer (u=0.719 > p=0.3)
+        OPS op1(m)[prep:Gauss|L=g6] op2(m)[brief:g11|L=g7,g11]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:prep(Tr=15.36) | Q_B=[-] Q_P=[-]
+Thu 14:41.24  [4 hint request] g7
+    g7 asks for a hint (stage 2); responsible op2 is brief
+        g7 waits in Q_H[op2]
+        OPS op1(m)[prep:Gauss|L=g6] op2(m)[brief:g11|L=g7,g11|QH=g7]
+        ROOMS Bank:ready Mansion:ready Croc:game(g7) Lab:game(g6) Gauss:prep(Tr=15.36) | Q_B=[-] Q_P=[-]
+Thu 14:43.09  [2 briefing end] g11
+    op2 finished briefing g11
+        GAME START g11 in Mansion (delay 0.00 min)
+        g11 stage 1: solve time 21.21 -> Thu 15:04.30
+    allocation: op2 serves own hint queue -> g7
+        start hint op2 -> g7 (waited 1.85, remaining solve 20.96)
+        OPS op1(m)[prep:Gauss|L=g6] op2(m)[hint:g7|L=g7,g11]
+        ROOMS Bank:ready Mansion:game(g11) Croc:game(g7) Lab:game(g6) Gauss:prep(Tr=15.36) | Q_B=[-] Q_P=[-]
+Thu 14:44.06  [1 group arrival] g10
+    g10 arrives for Bank (booked Thu 15:00.00), joins Q_B
+        OPS op1(m)[prep:Gauss|L=g6] op2(m)[hint:g7|L=g7,g11]
+        ROOMS Bank:ready Mansion:game(g11) Croc:game(g7) Lab:game(g6) Gauss:prep(Tr=15.36) | Q_B=[g10] Q_P=[-]
+Thu 14:45.54  [7 game end] g6
+    GAME END g6 in Lab: no success (played 60.00 min)
+        OPS op1(m)[prep:Gauss|L=-] op2(m)[hint:g7|L=g7,g11]
+        ROOMS Bank:ready Mansion:game(g11) Croc:game(g7) Lab:wait Gauss:prep(Tr=15.36) | Q_B=[g10] Q_P=[Lab]
+Thu 14:46.24  [6 hint-giving end] g7
+    op2 finished the hint to g7
+        g7 remaining solve time halved: 20.96 -> 10.48, stage end Thu 14:56.71
+    allocation: briefing g10
+        argmin N=2 among {op2} -> op2
+        start briefing g10 by op2 (N=3, W=5)
+        OPS op1(m)[prep:Gauss|L=-] op2(m)[brief:g10|L=g7,g11,g10]
+        ROOMS Bank:ready Mansion:game(g11) Croc:game(g7) Lab:wait Gauss:prep(Tr=15.36) | Q_B=[-] Q_P=[Lab]
+Thu 14:50.43  [2 briefing end] g10
+    op2 finished briefing g10
+        GAME START g10 in Bank (delay 0.00 min)
+        g10 stage 1: solve time 27.46 -> Thu 15:17.88
+    allocation: room prep Lab
+        random among {op2} -> op2
+        op2 starts prep of Lab (18.50 min)
+        OPS op1(m)[prep:Gauss|L=-] op2(m)[prep:Lab|L=g7,g11,g10]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g7) Lab:prep(Tr=18.50) Gauss:prep(Tr=15.36) | Q_B=[-] Q_P=[-]
+Thu 14:53.09  [5 hint offer] g11
+    g11 accepts the hint offer (u=0.420 <= p=0.5)
+    g11 asks for a hint (stage 1); responsible op2 is prep
+        op2 interrupts prep of Lab (15.84 min left)
+        start hint op2 -> g11 (waited 0.00, remaining solve 11.21)
+        OPS op1(m)[prep:Gauss|L=-] op2(m)[hint:g11|L=g7,g11,g10]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g7) Lab:wait(Tr=15.84) Gauss:prep(Tr=15.36) | Q_B=[-] Q_P=[Lab]
+Thu 14:54.64  [6 hint-giving end] g11
+    op2 finished the hint to g11
+        g11 remaining solve time halved: 11.21 -> 5.61, stage end Thu 15:00.25
+    allocation: room prep Lab
+        random among {op2} -> op2
+        op2 resumes prep of Lab (16.84 min incl. +1)
+        OPS op1(m)[prep:Gauss|L=-] op2(m)[prep:Lab|L=g7,g11,g10]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g7) Lab:prep(Tr=16.84) Gauss:prep(Tr=15.36) | Q_B=[-] Q_P=[-]
+Thu 14:55.10  [8 room-prep end] Gauss
+    op1 finished prep of Gauss
+        OPS op1(m)[free|L=-] op2(m)[prep:Lab|L=g7,g11,g10]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g7) Lab:prep(Tr=16.84) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 14:55.57  [1 group arrival] g9
+    g9 arrives for Croc (booked Thu 15:00.00), joins Q_B
+    allocation: briefing g9
+        argmin N=0 among {op1} -> op1
+        start briefing g9 by op1 (N=1, W=3)
+        OPS op1(m)[brief:g9|L=g9] op2(m)[prep:Lab|L=g7,g11,g10]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g7) Lab:prep(Tr=16.84) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 14:56.71  [3 stage end] g7
+    g7 completed stage 2
+        g7 stage 3: solve time 23.31 -> Thu 15:20.02
+        OPS op1(m)[brief:g9|L=g9] op2(m)[prep:Lab|L=g7,g11,g10]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g7) Lab:prep(Tr=16.84) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:00.00  [9 shift start] 
+    evening shift starts: op3, op4, op5
+        OPS op1(m)[brief:g9|L=g9] op2(m)[prep:Lab|L=g7,g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g7) Lab:prep(Tr=16.84) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:00.25  [3 stage end] g11
+    g11 completed stage 1
+        g11 stage 2: solve time 35.08 -> Thu 15:35.33
+        OPS op1(m)[brief:g9|L=g9] op2(m)[prep:Lab|L=g7,g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g7) Lab:prep(Tr=16.84) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:00.43  [5 hint offer] g10
+    g10 accepts the hint offer (u=0.371 <= p=0.5)
+    g10 asks for a hint (stage 1); responsible op2 is prep
+        op2 interrupts prep of Lab (11.05 min left)
+        start hint op2 -> g10 (waited 0.00, remaining solve 17.46)
+    allocation: room prep Lab
+        random among {op3, op4, op5} -> op3
+        op3 resumes prep of Lab (12.05 min incl. +1)
+        OPS op1(m)[brief:g9|L=g9] op2(m)[hint:g10|L=g7,g11,g10] op3(e)[prep:Lab|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g7) Lab:prep(Tr=12.05) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:01.41  [2 briefing end] g9
+    op1 finished briefing g9
+        g9 cannot start yet (room Croc game)
+        OPS op1(m)[free|L=g9] op2(m)[hint:g10|L=g7,g11,g10] op3(e)[prep:Lab|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g7) Lab:prep(Tr=12.05) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:02.42  [6 hint-giving end] g10
+    op2 finished the hint to g10
+        g10 remaining solve time halved: 17.46 -> 8.73, stage end Thu 15:11.15
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g7,g11,g10] op3(e)[prep:Lab|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g7) Lab:prep(Tr=12.05) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:03.42  [7 game end] g7
+    GAME END g7 in Croc: no success (played 60.00 min)
+    allocation: room prep Croc
+        random among {op1, op2, op4, op5} -> op2
+        op2 starts prep of Croc (18.24 min)
+        OPS op1(m)[free|L=g9] op2(m)[prep:Croc|L=g11,g10] op3(e)[prep:Lab|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:prep(Tr=18.24) Lab:prep(Tr=12.05) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:11.15  [3 stage end] g10
+    g10 completed stage 1
+        g10 stage 2: solve time 33.38 -> Thu 15:44.53
+        OPS op1(m)[free|L=g9] op2(m)[prep:Croc|L=g11,g10] op3(e)[prep:Lab|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:prep(Tr=18.24) Lab:prep(Tr=12.05) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:12.47  [8 room-prep end] Lab
+    op3 finished prep of Lab
+        OPS op1(m)[free|L=g9] op2(m)[prep:Croc|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:prep(Tr=18.24) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:13.47  [4 hint request] g11
+    g11 asks for a hint (stage 2); responsible op2 is prep
+        op2 interrupts prep of Croc (8.19 min left)
+        start hint op2 -> g11 (waited 0.00, remaining solve 21.85)
+    allocation: room prep Croc
+        random among {op1, op3, op4, op5} -> op1
+        op1 resumes prep of Croc (9.19 min incl. +1)
+        OPS op1(m)[prep:Croc|L=g9] op2(m)[hint:g11|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:prep(Tr=9.19) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:15.64  [6 hint-giving end] g11
+    op2 finished the hint to g11
+        g11 remaining solve time halved: 21.85 -> 10.93, stage end Thu 15:26.57
+        OPS op1(m)[prep:Croc|L=g9] op2(m)[free|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:prep(Tr=9.19) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:22.66  [8 room-prep end] Croc
+    op1 finished prep of Croc
+        GAME START g9 in Croc (delay 22.66 min)
+        g9 stage 1: solve time 26.48 -> Thu 15:49.14
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:22.68  [4 hint request] g10
+    g10 asks for a hint (stage 2); responsible op2 is free
+        start hint op2 -> g10 (waited 0.00, remaining solve 21.85)
+        OPS op1(m)[free|L=g9] op2(m)[hint:g10|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:24.16  [6 hint-giving end] g10
+    op2 finished the hint to g10
+        g10 remaining solve time halved: 21.85 -> 10.92, stage end Thu 15:35.08
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:26.57  [3 stage end] g11
+    g11 completed stage 2
+        g11 stage 3: solve time 25.70 -> Thu 15:52.27
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:31.27  [4 hint request] g9
+    g9 asks for a hint (stage 1); responsible op1 is free
+        start hint op1 -> g9 (waited 0.00, remaining solve 17.87)
+        OPS op1(m)[hint:g9|L=g9] op2(m)[free|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:34.54  [6 hint-giving end] g9
+    op1 finished the hint to g9
+        g9 remaining solve time halved: 17.87 -> 8.93, stage end Thu 15:43.47
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:35.08  [3 stage end] g10
+    g10 completed stage 2
+        g10 stage 3: solve time 31.25 -> Thu 16:06.33
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:36.66  [4 hint request] g11
+    g11 asks for a hint (stage 3); responsible op2 is free
+        start hint op2 -> g11 (waited 0.00, remaining solve 15.61)
+        OPS op1(m)[free|L=g9] op2(m)[hint:g11|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:39.59  [6 hint-giving end] g11
+    op2 finished the hint to g11
+        g11 remaining solve time halved: 15.61 -> 7.81, stage end Thu 15:47.39
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:40.31  [4 hint request] g9
+    g9 asks for a hint (stage 1); responsible op1 is free
+        start hint op1 -> g9 (waited 0.00, remaining solve 3.16)
+        OPS op1(m)[hint:g9|L=g9] op2(m)[free|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:42.89  [6 hint-giving end] g9
+    op1 finished the hint to g9
+        g9 remaining solve time halved: 3.16 -> 1.58, stage end Thu 15:44.47
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g11,g10] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:game(g11) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:43.09  [7 game end] g11
+    GAME END g11 in Mansion: no success (played 60.00 min)
+    allocation: room prep Mansion
+        random among {op1, op2, op3, op4, op5} -> op3
+        op3 starts prep of Mansion (12.43 min)
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g10] op3(e)[prep:Mansion|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:prep(Tr=12.43) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:44.47  [3 stage end] g9
+    g9 completed stage 1
+        g9 stage 2: solve time 48.46 -> Thu 16:32.92
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g10] op3(e)[prep:Mansion|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:prep(Tr=12.43) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:45.18  [4 hint request] g10
+    g10 asks for a hint (stage 3); responsible op2 is free
+        start hint op2 -> g10 (waited 0.00, remaining solve 21.16)
+        OPS op1(m)[free|L=g9] op2(m)[hint:g10|L=g10] op3(e)[prep:Mansion|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:prep(Tr=12.43) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:46.65  [6 hint-giving end] g10
+    op2 finished the hint to g10
+        g10 remaining solve time halved: 21.16 -> 10.58, stage end Thu 15:57.22
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g10] op3(e)[prep:Mansion|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g10) Mansion:prep(Tr=12.43) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:50.43  [7 game end] g10
+    GAME END g10 in Bank: no success (played 60.00 min)
+    allocation: room prep Bank
+        random among {op1, op2, op4, op5} -> op5
+        op5 starts prep of Bank (13.99 min)
+        OPS op1(m)[free|L=g9] op2(m)[free|L=-] op3(e)[prep:Mansion|L=-] op4(e)[free|L=-] op5(e)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=13.99) Mansion:prep(Tr=12.43) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:51.92  [4 hint request] g9
+    g9 asks for a hint (stage 2); responsible op1 is free
+        start hint op1 -> g9 (waited 0.00, remaining solve 41.00)
+        OPS op1(m)[hint:g9|L=g9] op2(m)[free|L=-] op3(e)[prep:Mansion|L=-] op4(e)[free|L=-] op5(e)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=13.99) Mansion:prep(Tr=12.43) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:52.81  [6 hint-giving end] g9
+    op1 finished the hint to g9
+        g9 remaining solve time halved: 41.00 -> 20.50, stage end Thu 16:13.31
+        OPS op1(m)[free|L=g9] op2(m)[free|L=-] op3(e)[prep:Mansion|L=-] op4(e)[free|L=-] op5(e)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=13.99) Mansion:prep(Tr=12.43) Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:55.52  [8 room-prep end] Mansion
+    op3 finished prep of Mansion
+        OPS op1(m)[free|L=g9] op2(m)[free|L=-] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=13.99) Mansion:ready Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:57.50  [1 group arrival] g15
+    g15 arrives for Croc (booked Thu 16:15.00), joins Q_B
+    allocation: briefing g15
+        argmin N=0 among {op2, op3, op4} -> op2
+        start briefing g15 by op2 (N=1, W=2)
+        OPS op1(m)[free|L=g9] op2(m)[brief:g15|L=g15] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=13.99) Mansion:ready Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:58.05  [4 hint request] g9
+    g9 asks for a hint (stage 2); responsible op1 is free
+        start hint op1 -> g9 (waited 0.00, remaining solve 15.25)
+        OPS op1(m)[hint:g9|L=g9] op2(m)[brief:g15|L=g15] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=13.99) Mansion:ready Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 15:58.86  [6 hint-giving end] g9
+    op1 finished the hint to g9
+        g9 remaining solve time halved: 15.25 -> 7.63, stage end Thu 16:06.49
+        OPS op1(m)[free|L=g9] op2(m)[brief:g15|L=g15] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=13.99) Mansion:ready Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 16:02.21  [2 briefing end] g15
+    op2 finished briefing g15
+        g15 cannot start yet (room Croc game)
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g15] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[prep:Bank|L=-]
+        ROOMS Bank:prep(Tr=13.99) Mansion:ready Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 16:04.42  [8 room-prep end] Bank
+    op5 finished prep of Bank
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g15] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 16:05.92  [1 group arrival] g16
+    g16 arrives for Mansion (booked Thu 16:15.00), joins Q_B
+    allocation: briefing g16
+        argmin N=0 among {op3, op4, op5} -> op5
+        start briefing g16 by op5 (N=1, W=1)
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g15] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[brief:g16|L=g16]
+        ROOMS Bank:ready Mansion:ready Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 16:06.32  [4 hint request] g9
+    g9 asks for a hint (stage 2); responsible op1 is free
+        start hint op1 -> g9 (waited 0.00, remaining solve 0.17)
+        OPS op1(m)[hint:g9|L=g9] op2(m)[free|L=g15] op3(e)[free|L=-] op4(e)[free|L=-] op5(e)[brief:g16|L=g16]
+        ROOMS Bank:ready Mansion:ready Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 16:06.96  [1 group arrival] g12
+    g12 arrives for Gauss (booked Thu 16:15.00), joins Q_B
+    allocation: briefing g12
+        argmin N=0 among {op3, op4} -> op3
+        start briefing g12 by op3 (N=1, W=1)
+        OPS op1(m)[hint:g9|L=g9] op2(m)[free|L=g15] op3(e)[brief:g12|L=g12] op4(e)[free|L=-] op5(e)[brief:g16|L=g16]
+        ROOMS Bank:ready Mansion:ready Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 16:09.99  [6 hint-giving end] g9
+    op1 finished the hint to g9
+        g9 remaining solve time halved: 0.17 -> 0.08, stage end Thu 16:10.07
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g15] op3(e)[brief:g12|L=g12] op4(e)[free|L=-] op5(e)[brief:g16|L=g16]
+        ROOMS Bank:ready Mansion:ready Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 16:10.07  [3 stage end] g9
+    g9 completed stage 2
+        g9 stage 3: solve time 41.40 -> Thu 16:51.47
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g15] op3(e)[brief:g12|L=g12] op4(e)[free|L=-] op5(e)[brief:g16|L=g16]
+        ROOMS Bank:ready Mansion:ready Croc:game(g9) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 16:11.62  [2 briefing end] g12
+    op3 finished briefing g12
+        GAME START g12 in Gauss (delay 0.00 min)
+        g12 stage 1: solve time 35.61 -> Thu 16:47.23
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=-] op5(e)[brief:g16|L=g16]
+        ROOMS Bank:ready Mansion:ready Croc:game(g9) Lab:ready Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:11.65  [2 briefing end] g16
+    op5 finished briefing g16
+        GAME START g16 in Mansion (delay 0.00 min)
+        g16 stage 1: solve time 24.30 -> Thu 16:35.95
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=-] op5(e)[free|L=g16]
+        ROOMS Bank:ready Mansion:game(g16) Croc:game(g9) Lab:ready Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:12.72  [1 group arrival] g13
+    g13 arrives for Lab (booked Thu 16:15.00), joins Q_B
+    allocation: briefing g13
+        argmin N=0 among {op4} -> op4
+        start briefing g13 by op4 (N=1, W=1)
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[brief:g13|L=g13] op5(e)[free|L=g16]
+        ROOMS Bank:ready Mansion:game(g16) Croc:game(g9) Lab:ready Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:16.29  [4 hint request] g9
+    g9 asks for a hint (stage 3); responsible op1 is free
+        start hint op1 -> g9 (waited 0.00, remaining solve 35.18)
+        OPS op1(m)[hint:g9|L=g9] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[brief:g13|L=g13] op5(e)[free|L=g16]
+        ROOMS Bank:ready Mansion:game(g16) Croc:game(g9) Lab:ready Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:17.64  [2 briefing end] g13
+    op4 finished briefing g13
+        GAME START g13 in Lab (delay 2.64 min)
+        g13 stage 1: solve time 21.90 -> Thu 16:39.53
+        OPS op1(m)[hint:g9|L=g9] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16]
+        ROOMS Bank:ready Mansion:game(g16) Croc:game(g9) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:18.68  [6 hint-giving end] g9
+    op1 finished the hint to g9
+        g9 remaining solve time halved: 35.18 -> 17.59, stage end Thu 16:36.27
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16]
+        ROOMS Bank:ready Mansion:game(g16) Croc:game(g9) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:19.94  [1 group arrival] g14
+    g14 arrives for Bank (booked Thu 16:15.00), joins Q_B
+    allocation: briefing g14
+        argmin N=1 among {op1, op2, op3, op4, op5} -> op5
+        start briefing g14 by op5 (N=2, W=2)
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[brief:g14|L=g16,g14]
+        ROOMS Bank:ready Mansion:game(g16) Croc:game(g9) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:21.62  [5 hint offer] g12
+    g12 refuses the hint offer (u=0.711 > p=0.3)
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[brief:g14|L=g16,g14]
+        ROOMS Bank:ready Mansion:game(g16) Croc:game(g9) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:21.65  [5 hint offer] g16
+    g16 refuses the hint offer (u=0.697 > p=0.3)
+        OPS op1(m)[free|L=g9] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[brief:g14|L=g16,g14]
+        ROOMS Bank:ready Mansion:game(g16) Croc:game(g9) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:22.66  [7 game end] g9
+    GAME END g9 in Croc: no success (played 60.00 min)
+    allocation: room prep Croc
+        random among {op1, op2, op3, op4} -> op4
+        op4 starts prep of Croc (12.46 min)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[prep:Croc|L=g13] op5(e)[brief:g14|L=g16,g14]
+        ROOMS Bank:ready Mansion:game(g16) Croc:prep(Tr=12.46) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:25.71  [2 briefing end] g14
+    op5 finished briefing g14
+        GAME START g14 in Bank (delay 10.71 min)
+        g14 stage 1: solve time 20.27 -> Thu 16:45.99
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[prep:Croc|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:prep(Tr=12.46) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:26.62  [5 hint offer] g12
+    g12 accepts the hint offer (u=0.114 <= p=0.3)
+    g12 asks for a hint (stage 1); responsible op3 is free
+        start hint op3 -> g12 (waited 0.00, remaining solve 20.61)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[hint:g12|L=g12] op4(e)[prep:Croc|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:prep(Tr=12.46) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:26.65  [5 hint offer] g16
+    g16 refuses the hint offer (u=0.690 > p=0.3)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[hint:g12|L=g12] op4(e)[prep:Croc|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:prep(Tr=12.46) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:27.64  [5 hint offer] g13
+    g13 refuses the hint offer (u=0.605 > p=0.3)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[hint:g12|L=g12] op4(e)[prep:Croc|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:prep(Tr=12.46) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:29.53  [6 hint-giving end] g12
+    op3 finished the hint to g12
+        g12 remaining solve time halved: 20.61 -> 10.30, stage end Thu 16:39.83
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[prep:Croc|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:prep(Tr=12.46) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:30.10  [4 hint request] g16
+    g16 asks for a hint (stage 1); responsible op5 is free
+        start hint op5 -> g16 (waited 0.00, remaining solve 5.85)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[prep:Croc|L=g13] op5(e)[hint:g16|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:prep(Tr=12.46) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:31.16  [6 hint-giving end] g16
+    op5 finished the hint to g16
+        g16 remaining solve time halved: 5.85 -> 2.93, stage end Thu 16:34.09
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[prep:Croc|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:prep(Tr=12.46) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:32.64  [5 hint offer] g13
+    g13 accepts the hint offer (u=0.298 <= p=0.3)
+    g13 asks for a hint (stage 1); responsible op4 is prep
+        op4 interrupts prep of Croc (2.49 min left)
+        start hint op4 -> g13 (waited 0.00, remaining solve 6.90)
+    allocation: room prep Croc
+        random among {op1, op2, op3, op5} -> op3
+        op3 resumes prep of Croc (3.49 min incl. +1)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[prep:Croc|L=g12] op4(e)[hint:g13|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:prep(Tr=3.49) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:34.09  [3 stage end] g16
+    g16 completed stage 1
+        g16 stage 2: solve time 27.00 -> Thu 17:01.09
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[prep:Croc|L=g12] op4(e)[hint:g13|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:prep(Tr=3.49) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:35.71  [5 hint offer] g14
+    g14 accepts the hint offer (u=0.297 <= p=0.3)
+    g14 asks for a hint (stage 1); responsible op5 is free
+        start hint op5 -> g14 (waited 0.00, remaining solve 10.27)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[prep:Croc|L=g12] op4(e)[hint:g13|L=g13] op5(e)[hint:g14|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:prep(Tr=3.49) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:36.04  [6 hint-giving end] g13
+    op4 finished the hint to g13
+        g13 remaining solve time halved: 6.90 -> 3.45, stage end Thu 16:39.48
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[prep:Croc|L=g12] op4(e)[free|L=g13] op5(e)[hint:g14|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:prep(Tr=3.49) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:36.12  [8 room-prep end] Croc
+    op3 finished prep of Croc
+        GAME START g15 in Croc (delay 21.12 min)
+        g15 stage 1: solve time 15.59 -> Thu 16:51.71
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[hint:g14|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:38.34  [6 hint-giving end] g14
+    op5 finished the hint to g14
+        g14 remaining solve time halved: 10.27 -> 5.14, stage end Thu 16:43.47
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:39.48  [3 stage end] g13
+    g13 completed stage 1
+        g13 stage 2: solve time 29.60 -> Thu 17:09.09
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:39.53  [5 hint offer] g12
+    g12 accepts the hint offer (u=0.094 <= p=0.3)
+    g12 asks for a hint (stage 1); responsible op3 is free
+        start hint op3 -> g12 (waited 0.00, remaining solve 0.30)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[hint:g12|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:42.61  [6 hint-giving end] g12
+    op3 finished the hint to g12
+        g12 remaining solve time halved: 0.30 -> 0.15, stage end Thu 16:42.76
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:42.76  [3 stage end] g12
+    g12 completed stage 1
+        g12 stage 2: solve time 44.16 -> Thu 17:26.92
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:43.47  [3 stage end] g14
+    g14 completed stage 1
+        g14 stage 2: solve time 26.24 -> Thu 17:09.71
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:46.12  [5 hint offer] g15
+    g15 accepts the hint offer (u=0.257 <= p=0.5)
+    g15 asks for a hint (stage 1); responsible op2 is free
+        start hint op2 -> g15 (waited 0.00, remaining solve 5.59)
+        OPS op1(m)[free|L=-] op2(m)[hint:g15|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:47.06  [6 hint-giving end] g15
+    op2 finished the hint to g15
+        g15 remaining solve time halved: 5.59 -> 2.80, stage end Thu 16:49.85
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:49.09  [5 hint offer] g16
+    g16 refuses the hint offer (u=0.466 > p=0.3)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:49.85  [3 stage end] g15
+    g15 completed stage 1
+        g15 stage 2: solve time 21.32 -> Thu 17:11.17
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:52.47  [4 hint request] g16
+    g16 asks for a hint (stage 2); responsible op5 is free
+        start hint op5 -> g16 (waited 0.00, remaining solve 8.62)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[hint:g16|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:54.26  [6 hint-giving end] g16
+    op5 finished the hint to g16
+        g16 remaining solve time halved: 8.62 -> 4.31, stage end Thu 16:58.57
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:54.48  [5 hint offer] g13
+    g13 refuses the hint offer (u=0.714 > p=0.3)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:57.76  [5 hint offer] g12
+    g12 refuses the hint offer (u=0.925 > p=0.3)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:58.47  [5 hint offer] g14
+    g14 accepts the hint offer (u=0.011 <= p=0.3)
+    g14 asks for a hint (stage 2); responsible op5 is free
+        start hint op5 -> g14 (waited 0.00, remaining solve 11.24)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[hint:g14|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:58.57  [3 stage end] g16
+    g16 completed stage 2
+        g16 stage 3: solve time 24.12 -> Thu 17:22.69
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[hint:g14|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:59.48  [5 hint offer] g13
+    g13 refuses the hint offer (u=0.999 > p=0.3)
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[hint:g14|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 16:59.99  [6 hint-giving end] g14
+    op5 finished the hint to g14
+        g14 remaining solve time halved: 11.24 -> 5.62, stage end Thu 17:05.61
+        OPS op1(m)[free|L=-] op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 17:00.00  [10 shift end] op1
+    scheduled end of op1's morning shift
+        op1 LEAVES (worked 420.00 min, overtime 0.00)
+        OPS op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 17:00.00  [10 shift end] op2
+    scheduled end of op2's morning shift
+        OPS op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 17:00.14  [4 hint request] g13
+    g13 asks for a hint (stage 2); responsible op4 is free
+        start hint op4 -> g13 (waited 0.00, remaining solve 8.95)
+        OPS op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[hint:g13|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 17:00.76  [4 hint request] g15
+    g15 asks for a hint (stage 2); responsible op2 is free
+        start hint op2 -> g15 (waited 0.00, remaining solve 10.41)
+        OPS op2(m)[hint:g15|L=g15] op3(e)[free|L=g12] op4(e)[hint:g13|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 17:01.56  [4 hint request] g12
+    g12 asks for a hint (stage 2); responsible op3 is free
+        start hint op3 -> g12 (waited 0.00, remaining solve 25.36)
+        OPS op2(m)[hint:g15|L=g15] op3(e)[hint:g12|L=g12] op4(e)[hint:g13|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 17:01.85  [6 hint-giving end] g13
+    op4 finished the hint to g13
+        g13 remaining solve time halved: 8.95 -> 4.47, stage end Thu 17:06.32
+        OPS op2(m)[hint:g15|L=g15] op3(e)[hint:g12|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 17:03.77  [6 hint-giving end] g12
+    op3 finished the hint to g12
+        g12 remaining solve time halved: 25.36 -> 12.68, stage end Thu 17:16.45
+        OPS op2(m)[hint:g15|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 17:04.90  [6 hint-giving end] g15
+    op2 finished the hint to g15
+        g15 remaining solve time halved: 10.41 -> 5.21, stage end Thu 17:10.10
+        OPS op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 17:05.61  [3 stage end] g14
+    g14 completed stage 2
+        g14 stage 3: solve time 27.14 -> Thu 17:32.75
+        OPS op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 17:06.32  [3 stage end] g13
+    g13 completed stage 2
+        g13 stage 3: solve time 27.09 -> Thu 17:33.41
+        OPS op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 17:10.10  [3 stage end] g15
+    g15 completed stage 2
+        g15 stage 3: solve time 16.73 -> Thu 17:26.84
+        OPS op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 17:10.57  [5 hint offer] g16
+    g16 accepts the hint offer (u=0.244 <= p=0.3)
+    g16 asks for a hint (stage 3); responsible op5 is free
+        start hint op5 -> g16 (waited 0.00, remaining solve 12.12)
+        OPS op2(m)[free|L=g15] op3(e)[free|L=g12] op4(e)[free|L=g13] op5(e)[hint:g16|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:game(g12) | Q_B=[-] Q_P=[-]
+Thu 17:11.62  [7 game end] g12
+    GAME END g12 in Gauss: no success (played 60.00 min)
+    allocation: room prep Gauss
+        random among {op3, op4} -> op3
+        op3 starts prep of Gauss (17.37 min)
+        OPS op2(m)[free|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[free|L=g13] op5(e)[hint:g16|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[-]
+Thu 17:11.65  [7 game end] g16
+    60 minutes over for g16 during a hint: game ends at hint end Thu 17:13.63
+        OPS op2(m)[free|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[free|L=g13] op5(e)[hint:g16|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[-]
+Thu 17:13.63  [6 hint-giving end] g16
+    op5 finished the hint to g16
+        g16 remaining solve time halved: 12.12 -> 6.06, stage end Thu 17:19.69
+        OPS op2(m)[free|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[free|L=g13] op5(e)[free|L=g16,g14]
+        ROOMS Bank:game(g14) Mansion:game(g16) Croc:game(g15) Lab:game(g13) Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[-]
+Thu 17:13.63  [7 game end] g16
+    GAME END g16 in Mansion: no success (played 61.98 min)
+    allocation: room prep Mansion
+        random among {op4, op5} -> op5
+        op5 starts prep of Mansion (18.42 min)
+        OPS op2(m)[free|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[free|L=g13] op5(e)[prep:Mansion|L=g14]
+        ROOMS Bank:game(g14) Mansion:prep(Tr=18.42) Croc:game(g15) Lab:game(g13) Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[-]
+Thu 17:17.07  [1 group arrival] g18
+    g18 arrives for Croc (booked Thu 17:30.00), joins Q_B
+    allocation: briefing g18
+        argmin N=1 among {op4} -> op4
+        start briefing g18 by op4 (N=2, W=3)
+        OPS op2(m)[free|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[brief:g18|L=g13,g18] op5(e)[prep:Mansion|L=g14]
+        ROOMS Bank:game(g14) Mansion:prep(Tr=18.42) Croc:game(g15) Lab:game(g13) Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[-]
+Thu 17:17.61  [5 hint offer] g14
+    g14 refuses the hint offer (u=0.620 > p=0.3)
+        OPS op2(m)[free|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[brief:g18|L=g13,g18] op5(e)[prep:Mansion|L=g14]
+        ROOMS Bank:game(g14) Mansion:prep(Tr=18.42) Croc:game(g15) Lab:game(g13) Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[-]
+Thu 17:17.64  [7 game end] g13
+    GAME END g13 in Lab: no success (played 60.00 min)
+        OPS op2(m)[free|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[brief:g18|L=g18] op5(e)[prep:Mansion|L=g14]
+        ROOMS Bank:game(g14) Mansion:prep(Tr=18.42) Croc:game(g15) Lab:wait Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[Lab]
+Thu 17:20.22  [4 hint request] g15
+    g15 asks for a hint (stage 3); responsible op2 is free
+        start hint op2 -> g15 (waited 0.00, remaining solve 6.61)
+        OPS op2(m)[hint:g15|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[brief:g18|L=g18] op5(e)[prep:Mansion|L=g14]
+        ROOMS Bank:game(g14) Mansion:prep(Tr=18.42) Croc:game(g15) Lab:wait Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[Lab]
+Thu 17:20.56  [1 group arrival] g17
+    g17 arrives for Bank (booked Thu 17:30.00), joins Q_B
+        OPS op2(m)[hint:g15|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[brief:g18|L=g18] op5(e)[prep:Mansion|L=g14]
+        ROOMS Bank:game(g14) Mansion:prep(Tr=18.42) Croc:game(g15) Lab:wait Gauss:prep(Tr=17.37) | Q_B=[g17] Q_P=[Lab]
+Thu 17:22.49  [6 hint-giving end] g15
+    op2 finished the hint to g15
+        g15 remaining solve time halved: 6.61 -> 3.31, stage end Thu 17:25.80
+        OPS op2(m)[free|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[brief:g18|L=g18] op5(e)[prep:Mansion|L=g14]
+        ROOMS Bank:game(g14) Mansion:prep(Tr=18.42) Croc:game(g15) Lab:wait Gauss:prep(Tr=17.37) | Q_B=[g17] Q_P=[Lab]
+Thu 17:22.61  [5 hint offer] g14
+    g14 accepts the hint offer (u=0.030 <= p=0.3)
+    g14 asks for a hint (stage 3); responsible op5 is prep
+        op5 interrupts prep of Mansion (9.43 min left)
+        start hint op5 -> g14 (waited 0.00, remaining solve 10.14)
+        OPS op2(m)[free|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[brief:g18|L=g18] op5(e)[hint:g14|L=g14]
+        ROOMS Bank:game(g14) Mansion:wait(Tr=9.43) Croc:game(g15) Lab:wait Gauss:prep(Tr=17.37) | Q_B=[g17] Q_P=[Mansion,Lab]
+Thu 17:23.25  [6 hint-giving end] g14
+    op5 finished the hint to g14
+        g14 remaining solve time halved: 10.14 -> 5.07, stage end Thu 17:28.32
+    allocation: briefing g17
+        argmin N=1 among {op5} -> op5
+        start briefing g17 by op5 (N=2, W=3)
+        OPS op2(m)[free|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[brief:g18|L=g18] op5(e)[brief:g17|L=g14,g17]
+        ROOMS Bank:game(g14) Mansion:wait(Tr=9.43) Croc:game(g15) Lab:wait Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[Mansion,Lab]
+Thu 17:23.82  [2 briefing end] g18
+    op4 finished briefing g18
+        g18 cannot start yet (room Croc game)
+    allocation: room prep Mansion
+        random among {op4} -> op4
+        op4 resumes prep of Mansion (10.43 min incl. +1)
+        OPS op2(m)[free|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[prep:Mansion|L=g18] op5(e)[brief:g17|L=g14,g17]
+        ROOMS Bank:game(g14) Mansion:prep(Tr=10.43) Croc:game(g15) Lab:wait Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[Lab]
+Thu 17:25.71  [7 game end] g14
+    GAME END g14 in Bank: no success (played 60.00 min)
+        OPS op2(m)[free|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[prep:Mansion|L=g18] op5(e)[brief:g17|L=g17]
+        ROOMS Bank:wait Mansion:prep(Tr=10.43) Croc:game(g15) Lab:wait Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[Lab,Bank]
+Thu 17:25.80  [3 stage end] g15
+    g15 completed stage 3
+        OPS op2(m)[free|L=g15] op3(e)[prep:Gauss|L=-] op4(e)[prep:Mansion|L=g18] op5(e)[brief:g17|L=g17]
+        ROOMS Bank:wait Mansion:prep(Tr=10.43) Croc:game(g15) Lab:wait Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[Lab,Bank]
+Thu 17:25.80  [7 game end] g15
+    GAME END g15 in Croc: SUCCESS (played 49.68 min)
+        op2 LEAVES (worked 445.80 min, overtime 25.80)
+        OPS op3(e)[prep:Gauss|L=-] op4(e)[prep:Mansion|L=g18] op5(e)[brief:g17|L=g17]
+        ROOMS Bank:wait Mansion:prep(Tr=10.43) Croc:wait Lab:wait Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[Lab,Bank,Croc]
+Thu 17:28.01  [2 briefing end] g17
+    op5 finished briefing g17
+        g17 cannot start yet (room Bank wait)
+    allocation: room prep Lab
+        random among {op5} -> op5
+        op5 starts prep of Lab (14.15 min)
+        OPS op3(e)[prep:Gauss|L=-] op4(e)[prep:Mansion|L=g18] op5(e)[prep:Lab|L=g17]
+        ROOMS Bank:wait Mansion:prep(Tr=10.43) Croc:wait Lab:prep(Tr=14.15) Gauss:prep(Tr=17.37) | Q_B=[-] Q_P=[Bank,Croc]
+Thu 17:28.99  [8 room-prep end] Gauss
+    op3 finished prep of Gauss
+    allocation: room prep Bank
+        random among {op3} -> op3
+        op3 starts prep of Bank (16.79 min)
+        OPS op3(e)[prep:Bank|L=-] op4(e)[prep:Mansion|L=g18] op5(e)[prep:Lab|L=g17]
+        ROOMS Bank:prep(Tr=16.79) Mansion:prep(Tr=10.43) Croc:wait Lab:prep(Tr=14.15) Gauss:ready | Q_B=[-] Q_P=[Croc]
+Thu 17:34.25  [8 room-prep end] Mansion
+    op4 finished prep of Mansion
+    allocation: room prep Croc
+        random among {op4} -> op4
+        op4 starts prep of Croc (13.46 min)
+        OPS op3(e)[prep:Bank|L=-] op4(e)[prep:Croc|L=g18] op5(e)[prep:Lab|L=g17]
+        ROOMS Bank:prep(Tr=16.79) Mansion:ready Croc:prep(Tr=13.46) Lab:prep(Tr=14.15) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 17:42.17  [8 room-prep end] Lab
+    op5 finished prep of Lab
+        OPS op3(e)[prep:Bank|L=-] op4(e)[prep:Croc|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:prep(Tr=16.79) Mansion:ready Croc:prep(Tr=13.46) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 17:45.77  [8 room-prep end] Bank
+    op3 finished prep of Bank
+        GAME START g17 in Bank (delay 15.77 min)
+        g17 stage 1: solve time 21.52 -> Thu 18:07.29
+        OPS op3(e)[free|L=-] op4(e)[prep:Croc|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:prep(Tr=13.46) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 17:47.71  [8 room-prep end] Croc
+    op4 finished prep of Croc
+        GAME START g18 in Croc (delay 17.71 min)
+        g18 stage 1: solve time 20.77 -> Thu 18:08.49
+        OPS op3(e)[free|L=-] op4(e)[free|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 17:55.77  [5 hint offer] g17
+    g17 accepts the hint offer (u=0.421 <= p=0.5)
+    g17 asks for a hint (stage 1); responsible op5 is free
+        start hint op5 -> g17 (waited 0.00, remaining solve 11.52)
+        OPS op3(e)[free|L=-] op4(e)[free|L=g18] op5(e)[hint:g17|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 17:57.21  [6 hint-giving end] g17
+    op5 finished the hint to g17
+        g17 remaining solve time halved: 11.52 -> 5.76, stage end Thu 18:02.97
+        OPS op3(e)[free|L=-] op4(e)[free|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 17:57.71  [5 hint offer] g18
+    g18 accepts the hint offer (u=0.488 <= p=0.5)
+    g18 asks for a hint (stage 1); responsible op4 is free
+        start hint op4 -> g18 (waited 0.00, remaining solve 10.77)
+        OPS op3(e)[free|L=-] op4(e)[hint:g18|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:00.45  [6 hint-giving end] g18
+    op4 finished the hint to g18
+        g18 remaining solve time halved: 10.77 -> 5.39, stage end Thu 18:05.83
+        OPS op3(e)[free|L=-] op4(e)[free|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:02.97  [3 stage end] g17
+    g17 completed stage 1
+        g17 stage 2: solve time 31.20 -> Thu 18:34.17
+        OPS op3(e)[free|L=-] op4(e)[free|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:05.83  [3 stage end] g18
+    g18 completed stage 1
+        g18 stage 2: solve time 31.36 -> Thu 18:37.19
+        OPS op3(e)[free|L=-] op4(e)[free|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:14.57  [4 hint request] g17
+    g17 asks for a hint (stage 2); responsible op5 is free
+        start hint op5 -> g17 (waited 0.00, remaining solve 19.60)
+        OPS op3(e)[free|L=-] op4(e)[free|L=g18] op5(e)[hint:g17|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:17.22  [6 hint-giving end] g17
+    op5 finished the hint to g17
+        g17 remaining solve time halved: 19.60 -> 9.80, stage end Thu 18:27.03
+        OPS op3(e)[free|L=-] op4(e)[free|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:19.55  [4 hint request] g18
+    g18 asks for a hint (stage 2); responsible op4 is free
+        start hint op4 -> g18 (waited 0.00, remaining solve 17.64)
+        OPS op3(e)[free|L=-] op4(e)[hint:g18|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:20.37  [6 hint-giving end] g18
+    op4 finished the hint to g18
+        g18 remaining solve time halved: 17.64 -> 8.82, stage end Thu 18:29.19
+        OPS op3(e)[free|L=-] op4(e)[free|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:27.03  [3 stage end] g17
+    g17 completed stage 2
+        g17 stage 3: solve time 20.70 -> Thu 18:47.73
+        OPS op3(e)[free|L=-] op4(e)[free|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:29.19  [3 stage end] g18
+    g18 completed stage 2
+        g18 stage 3: solve time 22.04 -> Thu 18:51.24
+        OPS op3(e)[free|L=-] op4(e)[free|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:29.69  [1 group arrival] g20
+    g20 arrives for Bank (booked Thu 18:45.00), joins Q_B
+    allocation: briefing g20
+        argmin N=0 among {op3} -> op3
+        start briefing g20 by op3 (N=1, W=3)
+        OPS op3(e)[brief:g20|L=g20] op4(e)[free|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:35.31  [2 briefing end] g20
+    op3 finished briefing g20
+        g20 cannot start yet (room Bank game)
+        OPS op3(e)[free|L=g20] op4(e)[free|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:39.03  [5 hint offer] g17
+    g17 accepts the hint offer (u=0.398 <= p=0.5)
+    g17 asks for a hint (stage 3); responsible op5 is free
+        start hint op5 -> g17 (waited 0.00, remaining solve 8.70)
+        OPS op3(e)[free|L=g20] op4(e)[free|L=g18] op5(e)[hint:g17|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:40.48  [4 hint request] g18
+    g18 asks for a hint (stage 3); responsible op4 is free
+        start hint op4 -> g18 (waited 0.00, remaining solve 10.76)
+        OPS op3(e)[free|L=g20] op4(e)[hint:g18|L=g18] op5(e)[hint:g17|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:41.45  [6 hint-giving end] g17
+    op5 finished the hint to g17
+        g17 remaining solve time halved: 8.70 -> 4.35, stage end Thu 18:45.80
+        OPS op3(e)[free|L=g20] op4(e)[hint:g18|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:41.52  [6 hint-giving end] g18
+    op4 finished the hint to g18
+        g18 remaining solve time halved: 10.76 -> 5.38, stage end Thu 18:46.90
+        OPS op3(e)[free|L=g20] op4(e)[free|L=g18] op5(e)[free|L=g17]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:44.90  [1 group arrival] g19
+    g19 arrives for Mansion (booked Thu 18:45.00), joins Q_B
+    allocation: briefing g19
+        argmin N=1 among {op3, op4, op5} -> op5
+        start briefing g19 by op5 (N=2, W=4)
+        OPS op3(e)[free|L=g20] op4(e)[free|L=g18] op5(e)[brief:g19|L=g17,g19]
+        ROOMS Bank:game(g17) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:45.77  [7 game end] g17
+    GAME END g17 in Bank: no success (played 60.00 min)
+    allocation: room prep Bank
+        random among {op3, op4} -> op4
+        op4 starts prep of Bank (15.53 min)
+        OPS op3(e)[free|L=g20] op4(e)[prep:Bank|L=g18] op5(e)[brief:g19|L=g19]
+        ROOMS Bank:prep(Tr=15.53) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:46.90  [3 stage end] g18
+    g18 completed stage 3
+        OPS op3(e)[free|L=g20] op4(e)[prep:Bank|L=g18] op5(e)[brief:g19|L=g19]
+        ROOMS Bank:prep(Tr=15.53) Mansion:ready Croc:game(g18) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:46.90  [7 game end] g18
+    GAME END g18 in Croc: SUCCESS (played 59.19 min)
+    allocation: room prep Croc
+        random among {op3} -> op3
+        op3 starts prep of Croc (15.91 min)
+        OPS op3(e)[prep:Croc|L=g20] op4(e)[prep:Bank|L=-] op5(e)[brief:g19|L=g19]
+        ROOMS Bank:prep(Tr=15.53) Mansion:ready Croc:prep(Tr=15.91) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:47.85  [1 group arrival] g21
+    g21 arrives for Lab (booked Thu 18:45.00), joins Q_B
+        OPS op3(e)[prep:Croc|L=g20] op4(e)[prep:Bank|L=-] op5(e)[brief:g19|L=g19]
+        ROOMS Bank:prep(Tr=15.53) Mansion:ready Croc:prep(Tr=15.91) Lab:ready Gauss:ready | Q_B=[g21] Q_P=[-]
+Thu 18:51.21  [2 briefing end] g19
+    op5 finished briefing g19
+        GAME START g19 in Mansion (delay 6.21 min)
+        g19 stage 1: solve time 26.44 -> Thu 19:17.64
+    allocation: briefing g21
+        argmin N=1 among {op5} -> op5
+        start briefing g21 by op5 (N=2, W=4)
+        OPS op3(e)[prep:Croc|L=g20] op4(e)[prep:Bank|L=-] op5(e)[brief:g21|L=g19,g21]
+        ROOMS Bank:prep(Tr=15.53) Mansion:game(g19) Croc:prep(Tr=15.91) Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 18:58.20  [2 briefing end] g21
+    op5 finished briefing g21
+        GAME START g21 in Lab (delay 13.20 min)
+        g21 stage 1: solve time 25.05 -> Thu 19:23.25
+        OPS op3(e)[prep:Croc|L=g20] op4(e)[prep:Bank|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:prep(Tr=15.53) Mansion:game(g19) Croc:prep(Tr=15.91) Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:01.21  [5 hint offer] g19
+    g19 accepts the hint offer (u=0.081 <= p=0.5)
+    g19 asks for a hint (stage 1); responsible op5 is free
+        start hint op5 -> g19 (waited 0.00, remaining solve 16.44)
+        OPS op3(e)[prep:Croc|L=g20] op4(e)[prep:Bank|L=-] op5(e)[hint:g19|L=g19,g21]
+        ROOMS Bank:prep(Tr=15.53) Mansion:game(g19) Croc:prep(Tr=15.91) Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:01.30  [8 room-prep end] Bank
+    op4 finished prep of Bank
+        GAME START g20 in Bank (delay 16.30 min)
+        g20 stage 1: solve time 17.27 -> Thu 19:18.57
+        OPS op3(e)[prep:Croc|L=g20] op4(e)[free|L=-] op5(e)[hint:g19|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:prep(Tr=15.91) Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:02.81  [8 room-prep end] Croc
+    op3 finished prep of Croc
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[hint:g19|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:04.66  [6 hint-giving end] g19
+    op5 finished the hint to g19
+        g19 remaining solve time halved: 16.44 -> 8.22, stage end Thu 19:12.88
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:06.73  [4 hint request] g20
+    g20 asks for a hint (stage 1); responsible op3 is free
+        start hint op3 -> g20 (waited 0.00, remaining solve 11.84)
+        OPS op3(e)[hint:g20|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:08.20  [5 hint offer] g21
+    g21 refuses the hint offer (u=0.823 > p=0.5)
+        OPS op3(e)[hint:g20|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:08.36  [6 hint-giving end] g20
+    op3 finished the hint to g20
+        g20 remaining solve time halved: 11.84 -> 5.92, stage end Thu 19:14.28
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:08.92  [4 hint request] g21
+    g21 asks for a hint (stage 1); responsible op5 is free
+        start hint op5 -> g21 (waited 0.00, remaining solve 14.33)
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[hint:g21|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:12.48  [6 hint-giving end] g21
+    op5 finished the hint to g21
+        g21 remaining solve time halved: 14.33 -> 7.17, stage end Thu 19:19.65
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:12.88  [3 stage end] g19
+    g19 completed stage 1
+        g19 stage 2: solve time 37.10 -> Thu 19:49.98
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:14.28  [3 stage end] g20
+    g20 completed stage 1
+        g20 stage 2: solve time 33.53 -> Thu 19:47.81
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:19.65  [3 stage end] g21
+    g21 completed stage 1
+        g21 stage 2: solve time 42.01 -> Thu 20:01.66
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:22.87  [4 hint request] g20
+    g20 asks for a hint (stage 2); responsible op3 is free
+        start hint op3 -> g20 (waited 0.00, remaining solve 24.94)
+        OPS op3(e)[hint:g20|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:23.24  [4 hint request] g19
+    g19 asks for a hint (stage 2); responsible op5 is free
+        start hint op5 -> g19 (waited 0.00, remaining solve 26.74)
+        OPS op3(e)[hint:g20|L=g20] op4(e)[free|L=-] op5(e)[hint:g19|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:25.05  [6 hint-giving end] g19
+    op5 finished the hint to g19
+        g19 remaining solve time halved: 26.74 -> 13.37, stage end Thu 19:38.42
+        OPS op3(e)[hint:g20|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:26.50  [6 hint-giving end] g20
+    op3 finished the hint to g20
+        g20 remaining solve time halved: 24.94 -> 12.47, stage end Thu 19:38.96
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:29.90  [4 hint request] g21
+    g21 asks for a hint (stage 2); responsible op5 is free
+        start hint op5 -> g21 (waited 0.00, remaining solve 31.76)
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[hint:g21|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:30.91  [6 hint-giving end] g21
+    op5 finished the hint to g21
+        g21 remaining solve time halved: 31.76 -> 15.88, stage end Thu 19:46.79
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:33.99  [4 hint request] g20
+    g20 asks for a hint (stage 2); responsible op3 is free
+        start hint op3 -> g20 (waited 0.00, remaining solve 4.98)
+        OPS op3(e)[hint:g20|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:36.60  [4 hint request] g19
+    g19 asks for a hint (stage 2); responsible op5 is free
+        start hint op5 -> g19 (waited 0.00, remaining solve 1.82)
+        OPS op3(e)[hint:g20|L=g20] op4(e)[free|L=-] op5(e)[hint:g19|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:37.16  [6 hint-giving end] g20
+    op3 finished the hint to g20
+        g20 remaining solve time halved: 4.98 -> 2.49, stage end Thu 19:39.65
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[hint:g19|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:37.64  [6 hint-giving end] g19
+    op5 finished the hint to g19
+        g19 remaining solve time halved: 1.82 -> 0.91, stage end Thu 19:38.55
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:38.55  [3 stage end] g19
+    g19 completed stage 2
+        g19 stage 3: solve time 30.65 -> Thu 20:09.21
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:39.65  [3 stage end] g20
+    g20 completed stage 2
+        g20 stage 3: solve time 19.95 -> Thu 19:59.61
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:42.85  [4 hint request] g21
+    g21 asks for a hint (stage 2); responsible op5 is free
+        start hint op5 -> g21 (waited 0.00, remaining solve 3.94)
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[hint:g21|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:44.09  [6 hint-giving end] g21
+    op5 finished the hint to g21
+        g21 remaining solve time halved: 3.94 -> 1.97, stage end Thu 19:46.05
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:46.05  [3 stage end] g21
+    g21 completed stage 2
+        g21 stage 3: solve time 35.93 -> Thu 20:21.98
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:46.70  [4 hint request] g20
+    g20 asks for a hint (stage 3); responsible op3 is free
+        start hint op3 -> g20 (waited 0.00, remaining solve 12.90)
+        OPS op3(e)[hint:g20|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:49.28  [6 hint-giving end] g20
+    op3 finished the hint to g20
+        g20 remaining solve time halved: 12.90 -> 6.45, stage end Thu 19:55.73
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:50.55  [5 hint offer] g19
+    g19 refuses the hint offer (u=0.885 > p=0.5)
+        OPS op3(e)[free|L=g20] op4(e)[free|L=-] op5(e)[free|L=g19,g21]
+        ROOMS Bank:game(g20) Mansion:game(g19) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:51.21  [7 game end] g19
+    GAME END g19 in Mansion: no success (played 60.00 min)
+    allocation: room prep Mansion
+        random among {op3, op4, op5} -> op3
+        op3 starts prep of Mansion (13.08 min)
+        OPS op3(e)[prep:Mansion|L=g20] op4(e)[free|L=-] op5(e)[free|L=g21]
+        ROOMS Bank:game(g20) Mansion:prep(Tr=13.08) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:55.73  [3 stage end] g20
+    g20 completed stage 3
+        OPS op3(e)[prep:Mansion|L=g20] op4(e)[free|L=-] op5(e)[free|L=g21]
+        ROOMS Bank:game(g20) Mansion:prep(Tr=13.08) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:55.73  [7 game end] g20
+    GAME END g20 in Bank: SUCCESS (played 54.43 min)
+    allocation: room prep Bank
+        random among {op4, op5} -> op5
+        op5 starts prep of Bank (13.59 min)
+        OPS op3(e)[prep:Mansion|L=-] op4(e)[free|L=-] op5(e)[prep:Bank|L=g21]
+        ROOMS Bank:prep(Tr=13.59) Mansion:prep(Tr=13.08) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:57.46  [4 hint request] g21
+    g21 asks for a hint (stage 3); responsible op5 is prep
+        op5 interrupts prep of Bank (11.86 min left)
+        start hint op5 -> g21 (waited 0.00, remaining solve 24.52)
+    allocation: room prep Bank
+        random among {op4} -> op4
+        op4 resumes prep of Bank (12.86 min incl. +1)
+        OPS op3(e)[prep:Mansion|L=-] op4(e)[prep:Bank|L=-] op5(e)[hint:g21|L=g21]
+        ROOMS Bank:prep(Tr=12.86) Mansion:prep(Tr=13.08) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:58.20  [7 game end] g21
+    60 minutes over for g21 during a hint: game ends at hint end Thu 19:58.58
+        OPS op3(e)[prep:Mansion|L=-] op4(e)[prep:Bank|L=-] op5(e)[hint:g21|L=g21]
+        ROOMS Bank:prep(Tr=12.86) Mansion:prep(Tr=13.08) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:58.58  [6 hint-giving end] g21
+    op5 finished the hint to g21
+        g21 remaining solve time halved: 24.52 -> 12.26, stage end Thu 20:10.84
+        OPS op3(e)[prep:Mansion|L=-] op4(e)[prep:Bank|L=-] op5(e)[free|L=g21]
+        ROOMS Bank:prep(Tr=12.86) Mansion:prep(Tr=13.08) Croc:ready Lab:game(g21) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:58.58  [7 game end] g21
+    GAME END g21 in Lab: no success (played 60.38 min)
+    allocation: room prep Lab
+        random among {op5} -> op5
+        op5 starts prep of Lab (12.00 min)
+        OPS op3(e)[prep:Mansion|L=-] op4(e)[prep:Bank|L=-] op5(e)[prep:Lab|L=-]
+        ROOMS Bank:prep(Tr=12.86) Mansion:prep(Tr=13.08) Croc:ready Lab:prep(Tr=12.00) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 19:59.44  [1 group arrival] g23
+    g23 arrives for Bank (booked Thu 20:00.00), joins Q_B
+        OPS op3(e)[prep:Mansion|L=-] op4(e)[prep:Bank|L=-] op5(e)[prep:Lab|L=-]
+        ROOMS Bank:prep(Tr=12.86) Mansion:prep(Tr=13.08) Croc:ready Lab:prep(Tr=12.00) Gauss:ready | Q_B=[g23] Q_P=[-]
+Thu 20:04.28  [8 room-prep end] Mansion
+    op3 finished prep of Mansion
+    allocation: briefing g23
+        argmin N=0 among {op3} -> op3
+        start briefing g23 by op3 (N=1, W=3)
+        OPS op3(e)[brief:g23|L=g23] op4(e)[prep:Bank|L=-] op5(e)[prep:Lab|L=-]
+        ROOMS Bank:prep(Tr=12.86) Mansion:ready Croc:ready Lab:prep(Tr=12.00) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:09.59  [2 briefing end] g23
+    op3 finished briefing g23
+        g23 cannot start yet (room Bank prep)
+        OPS op3(e)[free|L=g23] op4(e)[prep:Bank|L=-] op5(e)[prep:Lab|L=-]
+        ROOMS Bank:prep(Tr=12.86) Mansion:ready Croc:ready Lab:prep(Tr=12.00) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:10.32  [8 room-prep end] Bank
+    op4 finished prep of Bank
+        GAME START g23 in Bank (delay 10.32 min)
+        g23 stage 1: solve time 22.75 -> Thu 20:33.07
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[prep:Lab|L=-]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:prep(Tr=12.00) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:10.58  [8 room-prep end] Lab
+    op5 finished prep of Lab
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:16.98  [1 group arrival] g22
+    g22 arrives for Lab (booked Thu 20:00.00), joins Q_B
+    allocation: briefing g22
+        argmin N=0 among {op4, op5} -> op5
+        start briefing g22 by op5 (N=1, W=3)
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[brief:g22|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:19.22  [4 hint request] g23
+    g23 asks for a hint (stage 1); responsible op3 is free
+        start hint op3 -> g23 (waited 0.00, remaining solve 13.85)
+        OPS op3(e)[hint:g23|L=g23] op4(e)[free|L=-] op5(e)[brief:g22|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:20.51  [6 hint-giving end] g23
+    op3 finished the hint to g23
+        g23 remaining solve time halved: 13.85 -> 6.92, stage end Thu 20:27.43
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[brief:g22|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:22.57  [2 briefing end] g22
+    op5 finished briefing g22
+        GAME START g22 in Lab (delay 22.57 min)
+        g22 stage 1: solve time 31.97 -> Thu 20:54.54
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:27.43  [3 stage end] g23
+    g23 completed stage 1
+        g23 stage 2: solve time 27.57 -> Thu 20:55.00
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:30.02  [4 hint request] g22
+    g22 asks for a hint (stage 1); responsible op5 is free
+        start hint op5 -> g22 (waited 0.00, remaining solve 24.52)
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[hint:g22|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:31.66  [6 hint-giving end] g22
+    op5 finished the hint to g22
+        g22 remaining solve time halved: 24.52 -> 12.26, stage end Thu 20:43.92
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:33.01  [4 hint request] g23
+    g23 asks for a hint (stage 2); responsible op3 is free
+        start hint op3 -> g23 (waited 0.00, remaining solve 21.99)
+        OPS op3(e)[hint:g23|L=g23] op4(e)[free|L=-] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:36.08  [6 hint-giving end] g23
+    op3 finished the hint to g23
+        g23 remaining solve time halved: 21.99 -> 11.00, stage end Thu 20:47.08
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:38.64  [4 hint request] g22
+    g22 asks for a hint (stage 1); responsible op5 is free
+        start hint op5 -> g22 (waited 0.00, remaining solve 5.29)
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[hint:g22|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:39.27  [6 hint-giving end] g22
+    op5 finished the hint to g22
+        g22 remaining solve time halved: 5.29 -> 2.64, stage end Thu 20:41.91
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:41.91  [3 stage end] g22
+    g22 completed stage 1
+        g22 stage 2: solve time 46.34 -> Thu 21:28.25
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:43.88  [4 hint request] g23
+    g23 asks for a hint (stage 2); responsible op3 is free
+        start hint op3 -> g23 (waited 0.00, remaining solve 3.20)
+        OPS op3(e)[hint:g23|L=g23] op4(e)[free|L=-] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:46.60  [6 hint-giving end] g23
+    op3 finished the hint to g23
+        g23 remaining solve time halved: 3.20 -> 1.60, stage end Thu 20:48.20
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:48.20  [3 stage end] g23
+    g23 completed stage 2
+        g23 stage 3: solve time 19.43 -> Thu 21:07.63
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:49.26  [4 hint request] g22
+    g22 asks for a hint (stage 2); responsible op5 is free
+        start hint op5 -> g22 (waited 0.00, remaining solve 38.99)
+        OPS op3(e)[free|L=g23] op4(e)[free|L=-] op5(e)[hint:g22|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:51.28  [1 group arrival] g26
+    g26 arrives for Bank (booked Thu 21:15.00), joins Q_B
+    allocation: briefing g26
+        argmin N=0 among {op4} -> op4
+        start briefing g26 by op4 (N=1, W=2)
+        OPS op3(e)[free|L=g23] op4(e)[brief:g26|L=g26] op5(e)[hint:g22|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:51.55  [6 hint-giving end] g22
+    op5 finished the hint to g22
+        g22 remaining solve time halved: 38.99 -> 19.50, stage end Thu 21:11.05
+        OPS op3(e)[free|L=g23] op4(e)[brief:g26|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:54.42  [4 hint request] g23
+    g23 asks for a hint (stage 3); responsible op3 is free
+        start hint op3 -> g23 (waited 0.00, remaining solve 13.21)
+        OPS op3(e)[hint:g23|L=g23] op4(e)[brief:g26|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:55.82  [6 hint-giving end] g23
+    op3 finished the hint to g23
+        g23 remaining solve time halved: 13.21 -> 6.61, stage end Thu 21:02.42
+        OPS op3(e)[free|L=g23] op4(e)[brief:g26|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:57.07  [2 briefing end] g26
+    op4 finished briefing g26
+        g26 cannot start yet (room Bank game)
+        OPS op3(e)[free|L=g23] op4(e)[free|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 20:59.06  [4 hint request] g22
+    g22 asks for a hint (stage 2); responsible op5 is free
+        start hint op5 -> g22 (waited 0.00, remaining solve 11.99)
+        OPS op3(e)[free|L=g23] op4(e)[free|L=g26] op5(e)[hint:g22|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 21:01.83  [4 hint request] g23
+    g23 asks for a hint (stage 3); responsible op3 is free
+        start hint op3 -> g23 (waited 0.00, remaining solve 0.59)
+        OPS op3(e)[hint:g23|L=g23] op4(e)[free|L=g26] op5(e)[hint:g22|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 21:01.87  [6 hint-giving end] g22
+    op5 finished the hint to g22
+        g22 remaining solve time halved: 11.99 -> 6.00, stage end Thu 21:07.86
+        OPS op3(e)[hint:g23|L=g23] op4(e)[free|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 21:03.10  [6 hint-giving end] g23
+    op3 finished the hint to g23
+        g23 remaining solve time halved: 0.59 -> 0.30, stage end Thu 21:03.40
+        OPS op3(e)[free|L=g23] op4(e)[free|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 21:03.40  [3 stage end] g23
+    g23 completed stage 3
+        OPS op3(e)[free|L=g23] op4(e)[free|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:game(g23) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 21:03.40  [7 game end] g23
+    GAME END g23 in Bank: SUCCESS (played 53.08 min)
+    allocation: room prep Bank
+        random among {op3, op4, op5} -> op4
+        op4 starts prep of Bank (10.72 min)
+        OPS op3(e)[free|L=-] op4(e)[prep:Bank|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:prep(Tr=10.72) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 21:07.23  [1 group arrival] g27
+    g27 arrives for Gauss (booked Thu 21:15.00), joins Q_B
+    allocation: briefing g27
+        argmin N=0 among {op3} -> op3
+        start briefing g27 by op3 (N=1, W=2)
+        OPS op3(e)[brief:g27|L=g27] op4(e)[prep:Bank|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:prep(Tr=10.72) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 21:07.86  [3 stage end] g22
+    g22 completed stage 2
+        g22 stage 3: solve time 33.62 -> Thu 21:41.49
+        OPS op3(e)[brief:g27|L=g27] op4(e)[prep:Bank|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:prep(Tr=10.72) Mansion:ready Croc:ready Lab:game(g22) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 21:11.28  [2 briefing end] g27
+    op3 finished briefing g27
+        GAME START g27 in Gauss (delay 0.00 min)
+        g27 stage 1: solve time 19.94 -> Thu 21:31.22
+        OPS op3(e)[free|L=g27] op4(e)[prep:Bank|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:prep(Tr=10.72) Mansion:ready Croc:ready Lab:game(g22) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:14.04  [1 group arrival] g24
+    g24 arrives for Lab (booked Thu 21:15.00), joins Q_B
+    allocation: briefing g24
+        argmin N=1 among {op3, op5} -> op3
+        start briefing g24 by op3 (N=2, W=5)
+        OPS op3(e)[brief:g24|L=g27,g24] op4(e)[prep:Bank|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:prep(Tr=10.72) Mansion:ready Croc:ready Lab:game(g22) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:14.12  [8 room-prep end] Bank
+    op4 finished prep of Bank
+        GAME START g26 in Bank (delay 0.00 min)
+        g26 stage 1: solve time 23.88 -> Thu 21:38.00
+        OPS op3(e)[brief:g24|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:game(g26) Mansion:ready Croc:ready Lab:game(g22) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:15.66  [4 hint request] g22
+    g22 asks for a hint (stage 3); responsible op5 is free
+        start hint op5 -> g22 (waited 0.00, remaining solve 25.82)
+        OPS op3(e)[brief:g24|L=g27,g24] op4(e)[free|L=g26] op5(e)[hint:g22|L=g22]
+        ROOMS Bank:game(g26) Mansion:ready Croc:ready Lab:game(g22) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:17.36  [6 hint-giving end] g22
+    op5 finished the hint to g22
+        g22 remaining solve time halved: 25.82 -> 12.91, stage end Thu 21:30.27
+        OPS op3(e)[brief:g24|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g22]
+        ROOMS Bank:game(g26) Mansion:ready Croc:ready Lab:game(g22) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:17.87  [1 group arrival] g25
+    g25 arrives for Croc (booked Thu 21:15.00), joins Q_B
+    allocation: briefing g25
+        argmin N=1 among {op4, op5} -> op5
+        start briefing g25 by op5 (N=2, W=6)
+        OPS op3(e)[brief:g24|L=g27,g24] op4(e)[free|L=g26] op5(e)[brief:g25|L=g22,g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:ready Lab:game(g22) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:19.75  [2 briefing end] g24
+    op3 finished briefing g24
+        g24 cannot start yet (room Lab game)
+        OPS op3(e)[free|L=g27,g24] op4(e)[free|L=g26] op5(e)[brief:g25|L=g22,g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:ready Lab:game(g22) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:21.28  [5 hint offer] g27
+    g27 accepts the hint offer (u=0.242 <= p=0.5)
+    g27 asks for a hint (stage 1); responsible op3 is free
+        start hint op3 -> g27 (waited 0.00, remaining solve 9.94)
+        OPS op3(e)[hint:g27|L=g27,g24] op4(e)[free|L=g26] op5(e)[brief:g25|L=g22,g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:ready Lab:game(g22) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:22.22  [6 hint-giving end] g27
+    op3 finished the hint to g27
+        g27 remaining solve time halved: 9.94 -> 4.97, stage end Thu 21:27.19
+        OPS op3(e)[free|L=g27,g24] op4(e)[free|L=g26] op5(e)[brief:g25|L=g22,g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:ready Lab:game(g22) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:22.57  [7 game end] g22
+    GAME END g22 in Lab: no success (played 60.00 min)
+    allocation: room prep Lab
+        random among {op3, op4} -> op4
+        op4 starts prep of Lab (16.95 min)
+        OPS op3(e)[free|L=g27,g24] op4(e)[prep:Lab|L=g26] op5(e)[brief:g25|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:ready Lab:prep(Tr=16.95) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:23.83  [2 briefing end] g25
+    op5 finished briefing g25
+        GAME START g25 in Croc (delay 8.83 min)
+        g25 stage 1: solve time 28.67 -> Thu 21:52.51
+        OPS op3(e)[free|L=g27,g24] op4(e)[prep:Lab|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:prep(Tr=16.95) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:24.12  [5 hint offer] g26
+    g26 refuses the hint offer (u=0.652 > p=0.5)
+        OPS op3(e)[free|L=g27,g24] op4(e)[prep:Lab|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:prep(Tr=16.95) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:24.99  [4 hint request] g26
+    g26 asks for a hint (stage 1); responsible op4 is prep
+        op4 interrupts prep of Lab (14.54 min left)
+        start hint op4 -> g26 (waited 0.00, remaining solve 13.01)
+    allocation: room prep Lab
+        random among {op3, op5} -> op3
+        op3 resumes prep of Lab (15.54 min incl. +1)
+        OPS op3(e)[prep:Lab|L=g27,g24] op4(e)[hint:g26|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:prep(Tr=15.54) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:26.95  [6 hint-giving end] g26
+    op4 finished the hint to g26
+        g26 remaining solve time halved: 13.01 -> 6.51, stage end Thu 21:33.45
+        OPS op3(e)[prep:Lab|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:prep(Tr=15.54) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:27.19  [3 stage end] g27
+    g27 completed stage 1
+        g27 stage 2: solve time 37.81 -> Thu 22:05.00
+        OPS op3(e)[prep:Lab|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:prep(Tr=15.54) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:30.07  [4 hint request] g25
+    g25 asks for a hint (stage 1); responsible op5 is free
+        start hint op5 -> g25 (waited 0.00, remaining solve 22.44)
+        OPS op3(e)[prep:Lab|L=g27,g24] op4(e)[free|L=g26] op5(e)[hint:g25|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:prep(Tr=15.54) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:31.13  [6 hint-giving end] g25
+    op5 finished the hint to g25
+        g25 remaining solve time halved: 22.44 -> 11.22, stage end Thu 21:42.35
+        OPS op3(e)[prep:Lab|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:prep(Tr=15.54) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:33.45  [3 stage end] g26
+    g26 completed stage 1
+        g26 stage 2: solve time 25.41 -> Thu 21:58.86
+        OPS op3(e)[prep:Lab|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:prep(Tr=15.54) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:36.20  [4 hint request] g25
+    g25 asks for a hint (stage 1); responsible op5 is free
+        start hint op5 -> g25 (waited 0.00, remaining solve 6.15)
+        OPS op3(e)[prep:Lab|L=g27,g24] op4(e)[free|L=g26] op5(e)[hint:g25|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:prep(Tr=15.54) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:38.63  [6 hint-giving end] g25
+    op5 finished the hint to g25
+        g25 remaining solve time halved: 6.15 -> 3.08, stage end Thu 21:41.70
+        OPS op3(e)[prep:Lab|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:prep(Tr=15.54) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:39.67  [4 hint request] g27
+    g27 asks for a hint (stage 2); responsible op3 is prep
+        op3 interrupts prep of Lab (0.85 min left)
+        start hint op3 -> g27 (waited 0.00, remaining solve 25.33)
+    allocation: room prep Lab
+        random among {op4, op5} -> op4
+        op4 resumes prep of Lab (1.85 min incl. +1)
+        OPS op3(e)[hint:g27|L=g27,g24] op4(e)[prep:Lab|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:prep(Tr=1.85) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:41.52  [8 room-prep end] Lab
+    op4 finished prep of Lab
+        GAME START g24 in Lab (delay 26.52 min)
+        g24 stage 1: solve time 18.92 -> Thu 22:00.44
+        OPS op3(e)[hint:g27|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:41.70  [3 stage end] g25
+    g25 completed stage 1
+        g25 stage 2: solve time 43.04 -> Thu 22:24.74
+        OPS op3(e)[hint:g27|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:42.58  [6 hint-giving end] g27
+    op3 finished the hint to g27
+        g27 remaining solve time halved: 25.33 -> 12.66, stage end Thu 21:55.24
+        OPS op3(e)[free|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:45.58  [4 hint request] g26
+    g26 asks for a hint (stage 2); responsible op4 is free
+        start hint op4 -> g26 (waited 0.00, remaining solve 13.28)
+        OPS op3(e)[free|L=g27,g24] op4(e)[hint:g26|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:46.70  [6 hint-giving end] g26
+    op4 finished the hint to g26
+        g26 remaining solve time halved: 13.28 -> 6.64, stage end Thu 21:53.33
+        OPS op3(e)[free|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:47.96  [4 hint request] g25
+    g25 asks for a hint (stage 2); responsible op5 is free
+        start hint op5 -> g25 (waited 0.00, remaining solve 36.78)
+        OPS op3(e)[free|L=g27,g24] op4(e)[free|L=g26] op5(e)[hint:g25|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:48.35  [4 hint request] g24
+    g24 asks for a hint (stage 1); responsible op3 is free
+        start hint op3 -> g24 (waited 0.00, remaining solve 12.09)
+        OPS op3(e)[hint:g24|L=g27,g24] op4(e)[free|L=g26] op5(e)[hint:g25|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:50.36  [6 hint-giving end] g25
+    op5 finished the hint to g25
+        g25 remaining solve time halved: 36.78 -> 18.39, stage end Thu 22:08.75
+        OPS op3(e)[hint:g24|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:52.50  [6 hint-giving end] g24
+    op3 finished the hint to g24
+        g24 remaining solve time halved: 12.09 -> 6.05, stage end Thu 21:58.55
+        OPS op3(e)[free|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:53.33  [3 stage end] g26
+    g26 completed stage 2
+        g26 stage 3: solve time 24.43 -> Thu 22:17.77
+        OPS op3(e)[free|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:54.05  [4 hint request] g27
+    g27 asks for a hint (stage 2); responsible op3 is free
+        start hint op3 -> g27 (waited 0.00, remaining solve 1.19)
+        OPS op3(e)[hint:g27|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:56.46  [6 hint-giving end] g27
+    op3 finished the hint to g27
+        g27 remaining solve time halved: 1.19 -> 0.60, stage end Thu 21:57.06
+        OPS op3(e)[free|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:57.06  [3 stage end] g27
+    g27 completed stage 2
+        g27 stage 3: solve time 25.05 -> Thu 22:22.11
+        OPS op3(e)[free|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:58.55  [3 stage end] g24
+    g24 completed stage 1
+        g24 stage 2: solve time 31.09 -> Thu 22:29.65
+        OPS op3(e)[free|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 21:58.64  [4 hint request] g25
+    g25 asks for a hint (stage 2); responsible op5 is free
+        start hint op5 -> g25 (waited 0.00, remaining solve 10.11)
+        OPS op3(e)[free|L=g27,g24] op4(e)[free|L=g26] op5(e)[hint:g25|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 22:00.79  [6 hint-giving end] g25
+    op5 finished the hint to g25
+        g25 remaining solve time halved: 10.11 -> 5.06, stage end Thu 22:05.85
+        OPS op3(e)[free|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 22:05.33  [5 hint offer] g26
+    g26 accepts the hint offer (u=0.327 <= p=0.5)
+    g26 asks for a hint (stage 3); responsible op4 is free
+        start hint op4 -> g26 (waited 0.00, remaining solve 12.43)
+        OPS op3(e)[free|L=g27,g24] op4(e)[hint:g26|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 22:05.85  [3 stage end] g25
+    g25 completed stage 2
+        g25 stage 3: solve time 31.98 -> Thu 22:37.83
+        OPS op3(e)[free|L=g27,g24] op4(e)[hint:g26|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 22:06.61  [4 hint request] g24
+    g24 asks for a hint (stage 2); responsible op3 is free
+        start hint op3 -> g24 (waited 0.00, remaining solve 23.03)
+        OPS op3(e)[hint:g24|L=g27,g24] op4(e)[hint:g26|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 22:06.69  [6 hint-giving end] g26
+    op4 finished the hint to g26
+        g26 remaining solve time halved: 12.43 -> 6.22, stage end Thu 22:12.90
+        OPS op3(e)[hint:g24|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 22:07.61  [4 hint request] g27
+    g27 asks for a hint (stage 3); responsible op3 is hint
+        g27 waits in Q_H[op3]
+        OPS op3(e)[hint:g24|L=g27,g24|QH=g27] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 22:10.40  [6 hint-giving end] g24
+    op3 finished the hint to g24
+        g24 remaining solve time halved: 23.03 -> 11.52, stage end Thu 22:21.92
+    allocation: op3 serves own hint queue -> g27
+        start hint op3 -> g27 (waited 2.79, remaining solve 11.70)
+        OPS op3(e)[hint:g27|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 22:11.28  [7 game end] g27
+    60 minutes over for g27 during a hint: game ends at hint end Thu 22:12.61
+        OPS op3(e)[hint:g27|L=g27,g24] op4(e)[free|L=g26] op5(e)[free|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 22:12.05  [4 hint request] g25
+    g25 asks for a hint (stage 3); responsible op5 is free
+        start hint op5 -> g25 (waited 0.00, remaining solve 25.78)
+        OPS op3(e)[hint:g27|L=g27,g24] op4(e)[free|L=g26] op5(e)[hint:g25|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 22:12.61  [6 hint-giving end] g27
+    op3 finished the hint to g27
+        g27 remaining solve time halved: 11.70 -> 5.85, stage end Thu 22:18.46
+        OPS op3(e)[free|L=g27,g24] op4(e)[free|L=g26] op5(e)[hint:g25|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:game(g27) | Q_B=[-] Q_P=[-]
+Thu 22:12.61  [7 game end] g27
+    GAME END g27 in Gauss: no success (played 61.32 min)
+    allocation: room prep Gauss
+        random among {op3, op4} -> op4
+        op4 starts prep of Gauss (14.02 min)
+        OPS op3(e)[free|L=g24] op4(e)[prep:Gauss|L=g26] op5(e)[hint:g25|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:prep(Tr=14.02) | Q_B=[-] Q_P=[-]
+Thu 22:12.90  [3 stage end] g26
+    g26 completed stage 3
+        OPS op3(e)[free|L=g24] op4(e)[prep:Gauss|L=g26] op5(e)[hint:g25|L=g25]
+        ROOMS Bank:game(g26) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:prep(Tr=14.02) | Q_B=[-] Q_P=[-]
+Thu 22:12.90  [7 game end] g26
+    GAME END g26 in Bank: SUCCESS (played 58.79 min)
+    allocation: room prep Bank
+        random among {op3} -> op3
+        op3 starts prep of Bank (16.37 min)
+        OPS op3(e)[prep:Bank|L=g24] op4(e)[prep:Gauss|L=-] op5(e)[hint:g25|L=g25]
+        ROOMS Bank:prep(Tr=16.37) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:prep(Tr=14.02) | Q_B=[-] Q_P=[-]
+Thu 22:14.15  [6 hint-giving end] g25
+    op5 finished the hint to g25
+        g25 remaining solve time halved: 25.78 -> 12.89, stage end Thu 22:27.04
+        OPS op3(e)[prep:Bank|L=g24] op4(e)[prep:Gauss|L=-] op5(e)[free|L=g25]
+        ROOMS Bank:prep(Tr=16.37) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:prep(Tr=14.02) | Q_B=[-] Q_P=[-]
+Thu 22:17.33  [4 hint request] g24
+    g24 asks for a hint (stage 2); responsible op3 is prep
+        op3 interrupts prep of Bank (11.95 min left)
+        start hint op3 -> g24 (waited 0.00, remaining solve 4.59)
+    allocation: room prep Bank
+        random among {op5} -> op5
+        op5 resumes prep of Bank (12.95 min incl. +1)
+        OPS op3(e)[hint:g24|L=g24] op4(e)[prep:Gauss|L=-] op5(e)[prep:Bank|L=g25]
+        ROOMS Bank:prep(Tr=12.95) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:prep(Tr=14.02) | Q_B=[-] Q_P=[-]
+Thu 22:18.84  [6 hint-giving end] g24
+    op3 finished the hint to g24
+        g24 remaining solve time halved: 4.59 -> 2.30, stage end Thu 22:21.14
+        OPS op3(e)[free|L=g24] op4(e)[prep:Gauss|L=-] op5(e)[prep:Bank|L=g25]
+        ROOMS Bank:prep(Tr=12.95) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:prep(Tr=14.02) | Q_B=[-] Q_P=[-]
+Thu 22:21.14  [3 stage end] g24
+    g24 completed stage 2
+        g24 stage 3: solve time 24.36 -> Thu 22:45.50
+        OPS op3(e)[free|L=g24] op4(e)[prep:Gauss|L=-] op5(e)[prep:Bank|L=g25]
+        ROOMS Bank:prep(Tr=12.95) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:prep(Tr=14.02) | Q_B=[-] Q_P=[-]
+Thu 22:23.13  [4 hint request] g25
+    g25 asks for a hint (stage 3); responsible op5 is prep
+        op5 interrupts prep of Bank (7.14 min left)
+        start hint op5 -> g25 (waited 0.00, remaining solve 3.91)
+    allocation: room prep Bank
+        random among {op3} -> op3
+        op3 resumes prep of Bank (8.14 min incl. +1)
+        OPS op3(e)[prep:Bank|L=g24] op4(e)[prep:Gauss|L=-] op5(e)[hint:g25|L=g25]
+        ROOMS Bank:prep(Tr=8.14) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:prep(Tr=14.02) | Q_B=[-] Q_P=[-]
+Thu 22:23.83  [7 game end] g25
+    60 minutes over for g25 during a hint: game ends at hint end Thu 22:24.20
+        OPS op3(e)[prep:Bank|L=g24] op4(e)[prep:Gauss|L=-] op5(e)[hint:g25|L=g25]
+        ROOMS Bank:prep(Tr=8.14) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:prep(Tr=14.02) | Q_B=[-] Q_P=[-]
+Thu 22:24.20  [6 hint-giving end] g25
+    op5 finished the hint to g25
+        g25 remaining solve time halved: 3.91 -> 1.95, stage end Thu 22:26.15
+        OPS op3(e)[prep:Bank|L=g24] op4(e)[prep:Gauss|L=-] op5(e)[free|L=g25]
+        ROOMS Bank:prep(Tr=8.14) Mansion:ready Croc:game(g25) Lab:game(g24) Gauss:prep(Tr=14.02) | Q_B=[-] Q_P=[-]
+Thu 22:24.20  [7 game end] g25
+    GAME END g25 in Croc: no success (played 60.36 min)
+    allocation: room prep Croc
+        random among {op5} -> op5
+        op5 starts prep of Croc (19.38 min)
+        OPS op3(e)[prep:Bank|L=g24] op4(e)[prep:Gauss|L=-] op5(e)[prep:Croc|L=-]
+        ROOMS Bank:prep(Tr=8.14) Mansion:ready Croc:prep(Tr=19.38) Lab:game(g24) Gauss:prep(Tr=14.02) | Q_B=[-] Q_P=[-]
+Thu 22:26.63  [8 room-prep end] Gauss
+    op4 finished prep of Gauss
+        OPS op3(e)[prep:Bank|L=g24] op4(e)[free|L=-] op5(e)[prep:Croc|L=-]
+        ROOMS Bank:prep(Tr=8.14) Mansion:ready Croc:prep(Tr=19.38) Lab:game(g24) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 22:27.51  [4 hint request] g24
+    g24 asks for a hint (stage 3); responsible op3 is prep
+        op3 interrupts prep of Bank (3.77 min left)
+        start hint op3 -> g24 (waited 0.00, remaining solve 17.99)
+    allocation: room prep Bank
+        random among {op4} -> op4
+        op4 resumes prep of Bank (4.77 min incl. +1)
+        OPS op3(e)[hint:g24|L=g24] op4(e)[prep:Bank|L=-] op5(e)[prep:Croc|L=-]
+        ROOMS Bank:prep(Tr=4.77) Mansion:ready Croc:prep(Tr=19.38) Lab:game(g24) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 22:29.00  [6 hint-giving end] g24
+    op3 finished the hint to g24
+        g24 remaining solve time halved: 17.99 -> 9.00, stage end Thu 22:37.99
+        OPS op3(e)[free|L=g24] op4(e)[prep:Bank|L=-] op5(e)[prep:Croc|L=-]
+        ROOMS Bank:prep(Tr=4.77) Mansion:ready Croc:prep(Tr=19.38) Lab:game(g24) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 22:30.00  [10 shift end] op3
+    scheduled end of op3's evening shift
+        OPS op3(e)[free|L=g24] op4(e)[prep:Bank|L=-] op5(e)[prep:Croc|L=-]
+        ROOMS Bank:prep(Tr=4.77) Mansion:ready Croc:prep(Tr=19.38) Lab:game(g24) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 22:30.00  [10 shift end] op4
+    scheduled end of op4's evening shift
+        OPS op3(e)[free|L=g24] op4(e)[prep:Bank|L=-] op5(e)[prep:Croc|L=-]
+        ROOMS Bank:prep(Tr=4.77) Mansion:ready Croc:prep(Tr=19.38) Lab:game(g24) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 22:30.00  [10 shift end] op5
+    scheduled end of op5's evening shift
+        OPS op3(e)[free|L=g24] op4(e)[prep:Bank|L=-] op5(e)[prep:Croc|L=-]
+        ROOMS Bank:prep(Tr=4.77) Mansion:ready Croc:prep(Tr=19.38) Lab:game(g24) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 22:32.28  [8 room-prep end] Bank
+    op4 finished prep of Bank
+        OPS op3(e)[free|L=g24] op4(e)[free|L=-] op5(e)[prep:Croc|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:prep(Tr=19.38) Lab:game(g24) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 22:36.57  [4 hint request] g24
+    g24 asks for a hint (stage 3); responsible op3 is free
+        start hint op3 -> g24 (waited 0.00, remaining solve 1.42)
+        OPS op3(e)[hint:g24|L=g24] op4(e)[free|L=-] op5(e)[prep:Croc|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:prep(Tr=19.38) Lab:game(g24) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 22:39.98  [6 hint-giving end] g24
+    op3 finished the hint to g24
+        g24 remaining solve time halved: 1.42 -> 0.71, stage end Thu 22:40.69
+        OPS op3(e)[free|L=g24] op4(e)[free|L=-] op5(e)[prep:Croc|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:prep(Tr=19.38) Lab:game(g24) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 22:40.69  [3 stage end] g24
+    g24 completed stage 3
+        OPS op3(e)[free|L=g24] op4(e)[free|L=-] op5(e)[prep:Croc|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:prep(Tr=19.38) Lab:game(g24) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 22:40.69  [7 game end] g24
+    GAME END g24 in Lab: SUCCESS (played 59.17 min)
+    allocation: room prep Lab
+        random among {op3, op4} -> op3
+        op3 starts prep of Lab (17.24 min)
+        OPS op3(e)[prep:Lab|L=-] op4(e)[free|L=-] op5(e)[prep:Croc|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:prep(Tr=19.38) Lab:prep(Tr=17.24) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 22:43.57  [8 room-prep end] Croc
+    op5 finished prep of Croc
+        OPS op3(e)[prep:Lab|L=-] op4(e)[free|L=-] op5(e)[free|L=-]
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:prep(Tr=17.24) Gauss:ready | Q_B=[-] Q_P=[-]
+Thu 22:57.94  [8 room-prep end] Lab
+    op3 finished prep of Lab
+        op3 LEAVES (worked 477.94 min, overtime 27.94)
+        op4 LEAVES (worked 477.94 min, overtime 27.94)
+        op5 LEAVES (worked 477.94 min, overtime 27.94)
+        OPS (no operators)
+        ROOMS Bank:ready Mansion:ready Croc:ready Lab:ready Gauss:ready | Q_B=[-] Q_P=[-]
+
+RAW COUNTERS
+requests=40 rejected=13 groups=27 games=27 successes=9 last event=Thu 22:57.94 overtime=109.6 min
+utilization %: brief=6.2, hint=8.7, reset=18.4, total=33.3
+mean delay=8.70 min, room play %=41.9, hint wait by F=low:0.00, medium:0.08, high:0.13
